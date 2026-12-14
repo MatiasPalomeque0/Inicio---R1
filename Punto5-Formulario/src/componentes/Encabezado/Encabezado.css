@@ -1,0 +1,90 @@
+/*
+ * Archivo: Encabezado.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto5-Formulario.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+:root {
+  --r1-navbar-height: 4rem;
+  --r1-navbar-background: #edf5ed;
+  --r1-navbar-logo: #285d41;
+  --r1-navbar-text: #1e3929;
+  --r1-navbar-divider: #c2d2c4;
+  --r1-navbar-control: #dfeee1;
+  --r1-navbar-control-border: #8aab91;
+  --r1-navbar-control-hover: #cee5d4;
+}
+
+:root[data-theme="dark"] {
+  --r1-navbar-background: #15231b;
+  --r1-navbar-logo: #a9cfad;
+  --r1-navbar-text: #e3f2e6;
+  --r1-navbar-divider: #3a5142;
+  --r1-navbar-control: #243b2c;
+  --r1-navbar-control-border: #64846b;
+  --r1-navbar-control-hover: #34553e;
+}
+
+.r1-navbar {
+  box-sizing: border-box;
+  height: var(--r1-navbar-height);
+  border-bottom: 1px solid var(--r1-navbar-divider);
+  color: var(--r1-navbar-text);
+  background: var(--r1-navbar-background);
+}
+
+.r1-navbar__inner {
+  display: flex;
+  width: min(100% - 2rem, 78rem);
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-inline: auto;
+}
+
+.r1-navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.r1-navbar__logo {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  color: var(--r1-navbar-logo);
+}
+
+.r1-navbar .theme-toggle {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--r1-navbar-control-border);
+  border-radius: 50%;
+  color: var(--r1-navbar-text);
+  background: var(--r1-navbar-control);
+  cursor: pointer;
+  font-family: "Segoe UI Symbol", sans-serif;
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: none;
+}
+
+.r1-navbar .theme-toggle:hover {
+  background: var(--r1-navbar-control-hover);
+}
+
+.r1-navbar .theme-toggle:focus-visible {
+  outline: 2px solid var(--r1-navbar-logo);
+  outline-offset: 3px;
+}
+

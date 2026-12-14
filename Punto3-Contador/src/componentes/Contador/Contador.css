@@ -1,0 +1,113 @@
+/*
+ * Archivo: Contador.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto3-Contador.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.contador {
+  display: grid;
+  min-width: 0;
+  justify-items: center;
+  gap: clamp(0.75rem, 2.6vh, 1.15rem);
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 1.25rem;
+  background: var(--r1-surface);
+  box-shadow: var(--r1-panel-shadow);
+  text-align: center;
+  container-type: inline-size;
+}
+
+.contador h2 {
+  margin: 0;
+  color: var(--r1-text-secondary);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.contador__valor {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  min-height: clamp(4.25rem, 16vw, 6.5rem);
+  align-items: center;
+  margin: 0;
+  color: var(--r1-text);
+  font-size: clamp(2.75rem, 17cqi, 5.5rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.contador__valor[data-signo="positivo"] {
+  color: var(--r1-primary);
+}
+
+.contador__valor[data-signo="negativo"] {
+  color: var(--r1-danger-text);
+}
+
+.contador__valor--largo {
+  font-size: clamp(1rem, 8cqi, 2.65rem);
+}
+
+@keyframes aparecer-valor {
+  from { opacity: 0.8; transform: translateY(2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contador__numero--actualizado {
+    animation: aparecer-valor 150ms ease-out;
+  }
+}
+
+.contador__acciones {
+  display: grid;
+  width: min(100%, 13rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.contador button {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-button-text);
+  background: var(--r1-button-bg);
+  font-weight: 700;
+}
+
+.contador button:enabled:hover {
+  background: var(--r1-button-hover);
+}
+
+.contador button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.contador__acciones button {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+button.contador__reiniciar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  color: var(--r1-text);
+  background: transparent;
+  font-size: 0.9rem;
+}
+
+@media (max-height: 460px) {
+  .contador__valor {
+    min-height: 3.25rem;
+  }
+}
+

@@ -1,0 +1,33 @@
+/*
+ * Archivo: Aplicacion.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto1-HolaMundo.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.app {
+  display: grid;
+  width: min(100% - 2.5rem, 38rem);
+  min-height: calc(100vh - var(--r1-navbar-height));
+  min-height: calc(100dvh - var(--r1-navbar-height));
+  align-content: center;
+  gap: clamp(1rem, 4vh, 2rem);
+  margin-inline: auto;
+  padding-block: clamp(1.4rem, 5vh, 3.5rem);
+}
+
+.encabezado {
+  margin: 0;
+  color: var(--r1-text);
+  text-align: center;
+  font-size: clamp(1.7rem, 4.5vw, 2.8rem);
+  letter-spacing: -0.04em;
+}
+
+@media (max-height: 440px) {
+  .app {
+    gap: 0.75rem;
+    padding-block: 0.875rem;
+  }
+}
+

@@ -1,0 +1,179 @@
+/*
+ * Archivo: HolaMundo.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto1-HolaMundo.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.hola-mundo {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+}
+
+.hola-mundo__tarjeta {
+  display: grid;
+  width: 100%;
+  min-height: clamp(11rem, 36vw, 16rem);
+  place-items: center;
+  padding: clamp(1rem, 5vw, 2.75rem);
+  border: 1px solid var(--tarjeta-borde);
+  border-radius: 1.25rem;
+  color: var(--tarjeta-texto);
+  background: var(--tarjeta-fondo);
+  box-shadow: var(--tarjeta-sombra, none);
+  text-align: center;
+}
+
+.hola-mundo__saludo {
+  margin: 0;
+  font-size: var(--saludo-tamano, clamp(1.75rem, 7.5vw, 4.15rem));
+  font-weight: inherit;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.hola-mundo__tarjeta--clasico {
+  --tarjeta-fondo: #deebda;
+  --tarjeta-texto: #253e28;
+  --tarjeta-borde: #94ad90;
+  --tarjeta-sombra: 0 1rem 2.25rem rgb(47 86 53 / 13%);
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+:root[data-theme="dark"] .hola-mundo__tarjeta--clasico {
+  --tarjeta-fondo: #293d2d;
+  --tarjeta-texto: #e5f3e0;
+  --tarjeta-borde: #608668;
+  --tarjeta-sombra: 0 1rem 2.25rem rgb(9 27 14 / 42%);
+}
+
+.hola-mundo__tarjeta--moderno {
+  --tarjeta-fondo: #c4efda;
+  --tarjeta-texto: #114333;
+  --tarjeta-borde: #679e85;
+  --tarjeta-sombra: 0 1.25rem 2.65rem rgb(26 108 72 / 17%);
+  --saludo-tamano: clamp(1.9rem, 8vw, 4.35rem);
+  border-radius: 2.15rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+:root[data-theme="dark"] .hola-mundo__tarjeta--moderno {
+  --tarjeta-fondo: #143e2e;
+  --tarjeta-texto: #dcfbe9;
+  --tarjeta-borde: #4e9474;
+  --tarjeta-sombra: 0 1.25rem 2.65rem rgb(8 34 23 / 54%);
+}
+
+.hola-mundo__tarjeta--minimalista {
+  --tarjeta-fondo: #eaf1eb;
+  --tarjeta-texto: #344d3c;
+  --tarjeta-borde: #a6bba9;
+  --saludo-tamano: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 0.65rem;
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+}
+
+:root[data-theme="dark"] .hola-mundo__tarjeta--minimalista {
+  --tarjeta-fondo: #2a362e;
+  --tarjeta-texto: #d9e9dc;
+  --tarjeta-borde: #617767;
+}
+
+.hola-mundo__tarjeta--retro {
+  --tarjeta-fondo: #dbe6b4;
+  --tarjeta-texto: #39491e;
+  --tarjeta-borde: #657b3a;
+  --tarjeta-sombra: 0.4rem 0.4rem 0 #849951;
+  --saludo-tamano: clamp(1.55rem, 6vw, 3.3rem);
+  border-width: 2px;
+  border-radius: 0.22rem;
+  font-family: "Courier New", monospace;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+:root[data-theme="dark"] .hola-mundo__tarjeta--retro {
+  --tarjeta-fondo: #373f25;
+  --tarjeta-texto: #eef4cf;
+  --tarjeta-borde: #a1b075;
+  --tarjeta-sombra: 0.4rem 0.4rem 0 #667742;
+}
+
+.hola-mundo__tarjeta--creativo {
+  --tarjeta-fondo: linear-gradient(145deg, #e1f5ad, #bfe779);
+  --tarjeta-texto: #2c411b;
+  --tarjeta-borde: #83ad54;
+  --tarjeta-sombra: 0 1.05rem 2.45rem rgb(64 105 34 / 20%);
+  --saludo-tamano: clamp(2rem, 8.8vw, 4.5rem);
+  border-radius: 2.5rem 0.65rem 2.5rem 0.65rem;
+  font-family: "Palatino Linotype", Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+:root[data-theme="dark"] .hola-mundo__tarjeta--creativo {
+  --tarjeta-fondo: linear-gradient(145deg, #354b21, #203618);
+  --tarjeta-texto: #e2faa9;
+  --tarjeta-borde: #8cad55;
+  --tarjeta-sombra: 0 1.05rem 2.45rem rgb(16 31 10 / 55%);
+}
+
+.hola-mundo__tarjeta--creativo .hola-mundo__saludo {
+  line-height: 0.94;
+  text-align: start;
+  transform: rotate(-4deg);
+}
+
+.hola-mundo__tarjeta--creativo .hola-mundo__saludo span {
+  display: block;
+}
+
+.hola-mundo__tarjeta--creativo .hola-mundo__saludo span:last-child {
+  padding-inline-start: 0.65em;
+}
+
+.hola-mundo__estado {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--r1-text-secondary);
+  font-size: 0.875rem;
+}
+
+.hola-mundo__estado span:first-child {
+  font-weight: 700;
+}
+
+.hola-mundo__boton {
+  min-height: 2.75rem;
+  padding: 0.55rem 1.35rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-button-text);
+  background: var(--r1-button-bg);
+  font-weight: 700;
+}
+
+.hola-mundo__boton:hover {
+  background: var(--r1-button-hover);
+}
+
+@media (max-height: 440px) {
+  .hola-mundo {
+    gap: 0.65rem;
+  }
+
+  .hola-mundo__tarjeta {
+    min-height: 8.75rem;
+    padding-block: 0.875rem;
+  }
+}
+
+

@@ -1,0 +1,71 @@
+/*
+ * Archivo: global.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto5-Formulario.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --r1-bg: #edf5ed;
+  --r1-surface: #e3f0e5;
+  --r1-text: #1e3929;
+  --r1-text-secondary: #375a45;
+  --r1-primary: #285d41;
+  --r1-button-bg: #d2e9d7;
+  --r1-button-hover: #bce0c6;
+  --r1-button-text: #153a27;
+  --r1-button-border: #739c7e;
+  --r1-focus: #32714c;
+  --r1-field-bg: #f2f8f0;
+  --r1-panel-border: #94ad90;
+  --r1-panel-shadow: 0 1rem 2.25rem rgb(47 86 53 / 13%);
+  --r1-danger-text: #9a2437;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --r1-bg: #15231b;
+  --r1-surface: #243b2c;
+  --r1-text: #e3f2e6;
+  --r1-text-secondary: #b8d5bd;
+  --r1-primary: #a1d2af;
+  --r1-button-bg: #2b4d37;
+  --r1-button-hover: #355f43;
+  --r1-button-text: #e4f6e6;
+  --r1-button-border: #6a9477;
+  --r1-focus: #93d6a7;
+  --r1-field-bg: #1b2e22;
+  --r1-panel-border: #608668;
+  --r1-panel-shadow: 0 1rem 2.25rem rgb(9 27 14 / 42%);
+  --r1-danger-text: #f8aab4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--r1-text);
+  background: var(--r1-bg);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--r1-focus);
+  outline-offset: 3px;
+}
+

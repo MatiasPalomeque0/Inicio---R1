@@ -1,0 +1,72 @@
+/*
+ * Archivo: GestorTarjetas.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto2-TarjetaPresentacion.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.gestor-tarjetas {
+  display: grid;
+  min-width: 0;
+  align-items: start;
+  gap: clamp(1.25rem, 3vw, 2rem);
+}
+
+.gestor-tarjetas__columna-formulario {
+  display: grid;
+  min-width: 0;
+  gap: 0.75rem;
+}
+
+.gestor-tarjetas__mensaje,
+.gestor-tarjetas__alerta {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.7rem;
+  color: var(--r1-text);
+  background: var(--r1-button-bg);
+  font-weight: 700;
+}
+
+.gestor-tarjetas__alerta {
+  border-color: var(--r1-danger-text);
+  color: var(--r1-danger-text);
+  background: var(--r1-danger-soft);
+}
+
+.gestor-tarjetas__dialogo {
+  width: min(100% - 2rem, 28rem);
+  max-height: calc(100% - 2rem);
+  padding: 1.5rem;
+  color: var(--r1-text);
+}
+
+.gestor-tarjetas__dialogo::backdrop {
+  background: rgb(15 34 22 / 68%);
+}
+
+.gestor-tarjetas__dialogo h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.gestor-tarjetas__dialogo > p:not([role="alert"]) {
+  color: var(--r1-text-secondary);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.gestor-tarjetas__dialogo-acciones {
+  display: flex;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+@media (min-width: 52rem) {
+  .gestor-tarjetas {
+    grid-template-columns: minmax(19rem, 24rem) minmax(0, 1fr);
+  }
+}
+

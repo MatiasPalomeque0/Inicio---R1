@@ -1,0 +1,116 @@
+/*
+ * Archivo: Aplicacion.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto2-TarjetaPresentacion.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.app {
+  width: min(100% - 2rem, 72rem);
+  min-height: calc(100vh - var(--r1-navbar-height));
+  min-height: calc(100dvh - var(--r1-navbar-height));
+  margin-inline: auto;
+  padding-block: clamp(1.4rem, 5vh, 3.5rem);
+}
+
+.encabezado {
+  margin: 0 0 clamp(1rem, 4vh, 2rem);
+  color: var(--r1-text);
+  font-size: clamp(1.7rem, 4.5vw, 2.8rem);
+  letter-spacing: -0.04em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.formulario-tarjeta,
+.tarjeta,
+.gestor-tarjetas__dialogo {
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 1.25rem;
+  background: var(--r1-surface);
+  box-shadow: var(--r1-panel-shadow);
+}
+
+:is(.formulario-tarjeta, .tarjeta__acciones, .gestor-tarjetas__dialogo-acciones) button,
+.formulario-tarjeta input::file-selector-button {
+  min-height: 2.75rem;
+  padding: 0.55rem 1.35rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-button-text);
+  background: var(--r1-button-bg);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:is(.formulario-tarjeta, .tarjeta__acciones, .gestor-tarjetas__dialogo-acciones) button:hover,
+.formulario-tarjeta input::file-selector-button:hover {
+  background: var(--r1-button-hover);
+}
+
+button.formulario-tarjeta__cancelar,
+button.gestor-tarjetas__cancelar {
+  color: var(--r1-text);
+  background: transparent;
+}
+
+button.formulario-tarjeta__cancelar:hover,
+button.gestor-tarjetas__cancelar:hover {
+  background: var(--r1-button-bg);
+}
+
+button.formulario-tarjeta__cancelar:active,
+button.gestor-tarjetas__cancelar:active {
+  background: var(--r1-button-hover);
+}
+
+button.tarjeta__eliminar {
+  border-color: var(--r1-danger-text);
+  color: var(--r1-danger-text);
+  background: transparent;
+}
+
+button.tarjeta__eliminar:hover {
+  background: var(--r1-danger-soft);
+}
+
+button.tarjeta__eliminar:active {
+  background: var(--r1-danger-pressed);
+}
+
+button.gestor-tarjetas__confirmar {
+  border-color: transparent;
+  color: var(--r1-danger-ink);
+  background: var(--r1-danger-fill);
+}
+
+button.gestor-tarjetas__confirmar:hover {
+  background: var(--r1-danger-hover);
+}
+
+button.gestor-tarjetas__confirmar:active {
+  background: var(--r1-danger-active);
+}
+
+button.gestor-tarjetas__confirmar:disabled {
+  background: var(--r1-danger-disabled);
+}
+
+button.tarjeta__eliminar:focus-visible,
+button.gestor-tarjetas__confirmar:focus-visible {
+  outline-color: var(--r1-danger-text);
+}
+
+button.formulario-tarjeta__cancelar:disabled,
+button.gestor-tarjetas__cancelar:disabled,
+button.tarjeta__eliminar:disabled,
+button.gestor-tarjetas__confirmar:disabled {
+  cursor: not-allowed;
+}
+
+button.tarjeta__eliminar:disabled,
+button.gestor-tarjetas__cancelar:disabled {
+  opacity: 0.65;
+}
+

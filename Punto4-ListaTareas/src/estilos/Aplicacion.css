@@ -1,0 +1,15 @@
+/*
+ * Archivo: Aplicacion.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto4-ListaTareas.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.app {
+  width: min(100% - 2rem, 74rem);
+  min-height: calc(100vh - var(--r1-navbar-height));
+  min-height: calc(100dvh - var(--r1-navbar-height));
+  margin-inline: auto;
+  padding-block: clamp(1.25rem, 4vw, 2.75rem) 3.5rem;
+}
+

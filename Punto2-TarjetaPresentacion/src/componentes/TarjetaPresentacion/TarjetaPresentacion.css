@@ -1,0 +1,63 @@
+/*
+ * Archivo: TarjetaPresentacion.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto2-TarjetaPresentacion.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.tarjeta {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  text-align: center;
+}
+
+.tarjeta__imagen {
+  display: block;
+  width: 6.5rem;
+  max-width: 100%;
+  aspect-ratio: 1;
+}
+
+img.tarjeta__imagen {
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 50%;
+  background: var(--r1-field-bg);
+  object-fit: contain;
+}
+
+.tarjeta__contenido {
+  min-width: 0;
+  width: 100%;
+}
+
+.tarjeta__nombre {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta__profesion {
+  margin: 0.45rem 0 0;
+  color: var(--r1-text-secondary);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.tarjeta__acciones button {
+  max-width: 100%;
+}
+
