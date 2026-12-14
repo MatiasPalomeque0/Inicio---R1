@@ -1,0 +1,365 @@
+/*
+ * Archivo: ListaTareas.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto4-ListaTareas.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.lista-tareas {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+}
+
+.lista-tareas :is(h1, h2, h3, h4, p, dl, dd) { margin: 0; }
+
+.lista-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 0.8rem 1.25rem;
+}
+
+.lista-encabezado h1 {
+  font-size: clamp(1.7rem, 4.5vw, 2.8rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.lista-encabezado p { margin-top: 0.35rem; }
+
+.lista-acciones,
+.tarea-acciones,
+.acciones-dialogo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lista-tareas button,
+.lista-tareas :is(input:not([hidden]), select, textarea) {
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-text);
+  background: var(--r1-field-bg);
+}
+
+.lista-tareas button {
+  color: var(--r1-button-text);
+  background: var(--r1-button-bg);
+  font-weight: 700;
+}
+
+.lista-tareas button:enabled:hover { background: var(--r1-button-hover); }
+
+.lista-tareas button.boton-primario {
+  border-color: var(--r1-primary);
+  color: var(--r1-on-primary);
+  background: var(--r1-primary);
+}
+
+.lista-tareas button.boton-primario:enabled:hover { filter: brightness(0.9); }
+
+.lista-tareas button.boton-peligro {
+  border-color: var(--r1-danger-text);
+  color: var(--r1-danger-text);
+  background: transparent;
+}
+
+.lista-tareas button.boton-peligro:enabled:hover { background: var(--r1-danger-soft); }
+
+.lista-tareas button.boton-destructivo {
+  border-color: var(--r1-danger-fill);
+  color: #fff7f8;
+  background: var(--r1-danger-fill);
+}
+
+.lista-tareas button.boton-destructivo:enabled:hover { background: var(--r1-danger-hover); }
+
+.lista-tareas button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.texto-secundario { color: var(--r1-text-secondary); }
+
+.estadisticas-tareas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.4rem, 1.5vw, 0.85rem);
+}
+
+.estadistica,
+.panel-entregas,
+.filtros-tareas,
+.columna-tareas {
+  min-width: 0;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 1.25rem;
+  background: var(--r1-surface);
+}
+
+.estadistica {
+  display: grid;
+  align-content: space-between;
+  gap: 0.4rem;
+  padding: clamp(0.55rem, 1.7vw, 1rem);
+}
+
+.estadistica dt {
+  color: var(--r1-text-secondary);
+  font-size: clamp(0.82rem, 2vw, 1rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.estadistica dd {
+  color: var(--r1-primary);
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.estadistica-en-proceso { background: var(--r1-button-bg); }
+.estadistica-completada { background: var(--r1-field-bg); }
+
+.panel-entregas { padding: 0.9rem 1rem; }
+
+.panel-entregas h2,
+.tablero-tareas h2 {
+  margin-bottom: 0.55rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.025em;
+}
+
+.entregas-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entrega-item {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  min-width: 0;
+  padding: 0.2rem 0.65rem 0.55rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.7rem;
+  background: var(--r1-field-bg);
+  font-size: 0.9rem;
+}
+
+.lista-tareas button.localizar-tarea {
+  width: 100%;
+  padding-inline: 0;
+  border-color: transparent;
+  color: var(--r1-primary);
+  background: transparent;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.lista-tareas button.localizar-tarea:enabled:hover {
+  background: transparent;
+  text-decoration: underline;
+}
+
+.entrega-vencida { color: var(--r1-danger-text); font-weight: 700; }
+
+.filtros-tareas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+  gap: 0.6rem;
+  padding: 0.8rem;
+}
+
+.campo-tarea {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.campo-tarea :is(input, select, textarea) {
+  width: 100%;
+  font-weight: 400;
+}
+
+.campo-tarea input::placeholder { color: var(--r1-text-secondary); opacity: 1; }
+
+.campo-tarea textarea { min-height: 6rem; resize: vertical; }
+
+.campo-tarea [aria-invalid="true"] {
+  border-color: var(--r1-danger-text);
+  box-shadow: inset 0 0 0 1px var(--r1-danger-text);
+}
+
+.campo-tarea [aria-invalid="true"]:focus-visible { outline-color: var(--r1-danger-text); }
+
+.columnas-tareas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+}
+
+.columna-tareas { padding: 0.7rem; }
+
+.columna-encabezado {
+  min-height: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem;
+  padding-inline: 0.2rem;
+}
+
+.columna-encabezado h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  font-size: 1rem;
+}
+
+.cantidad-columna {
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 999px;
+  color: var(--r1-text);
+  background: var(--r1-field-bg);
+  font-size: 0.8rem;
+}
+
+.lista-tareas button.boton-contraer { padding-inline: 0.55rem; font-size: 0.82rem; }
+
+.columna-lista:not([hidden]) {
+  display: grid;
+  gap: 0.55rem;
+  padding-top: 0.45rem;
+}
+
+.columna-vacia {
+  padding: 0.65rem;
+  color: var(--r1-text-secondary);
+  font-size: 0.9rem;
+}
+
+.tarjeta-tarea {
+  display: grid;
+  min-width: 0;
+  gap: 0.65rem;
+  padding: 0.85rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.9rem;
+  background: var(--r1-field-bg);
+  overflow-wrap: anywhere;
+  scroll-margin: 1rem;
+}
+
+.tarjeta-tarea h4 { font-size: 1.02rem; line-height: 1.25; }
+
+.tarjeta-tarea-descripcion {
+  color: var(--r1-text-secondary);
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.tarea-datos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.65rem;
+  font-size: 0.82rem;
+}
+
+.prioridad {
+  padding: 0.25rem 0.45rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.55rem;
+  font-weight: 700;
+}
+
+.prioridad-media { background: var(--r1-surface); }
+.prioridad-alta { background: var(--r1-button-bg); color: var(--r1-primary); }
+
+.tarea-controles { display: grid; gap: 0.55rem; }
+.tarea-acciones button { flex: 1 1 auto; font-size: 0.9rem; }
+.tarea-controles select { background: var(--r1-surface); }
+
+.lista-tareas .aviso,
+.lista-tareas .aviso-error {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.7rem;
+  background: var(--r1-field-bg);
+  overflow-wrap: anywhere;
+}
+
+.lista-tareas .aviso-error,
+.error-campo {
+  color: var(--r1-danger-text);
+  font-weight: 700;
+}
+
+.lista-tareas .aviso-error { border-color: var(--r1-danger-text); background: var(--r1-danger-soft); }
+.tablero-tareas > .aviso { margin-bottom: 0.65rem; }
+
+.dialogo-tareas {
+  width: min(100% - 2rem, 32rem);
+  max-height: calc(100% - 2rem);
+  padding: clamp(1rem, 4vw, 1.7rem);
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 1.25rem;
+  color: var(--r1-text);
+  background: var(--r1-surface);
+  box-shadow: var(--r1-panel-shadow);
+  overflow-wrap: anywhere;
+}
+
+.dialogo-tareas::backdrop { background: rgb(15 34 22 / 68%); }
+
+.lista-tareas .dialogo-tareas > p { margin-bottom: 0.75rem; }
+
+.dialogo-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.lista-tareas .formulario-tarea[hidden] { display: none; }
+
+.descartar-tarea { display: grid; gap: 0.75rem; }
+
+.formulario-tarea { display: grid; gap: 0.8rem; }
+
+.campos-tarea-par {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.acciones-dialogo { margin-top: 0.35rem; }
+
+@media (min-width: 40rem) {
+  .filtros-tareas { grid-template-columns: minmax(8rem, 2fr) repeat(2, minmax(7rem, 1fr)) auto; }
+}
+
+@media (min-width: 56rem) {
+  .columnas-tareas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+

@@ -1,0 +1,41 @@
+/* Control flotante para cambiar la paleta sin alterar el contenido. */
+.theme-toggle {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 110;
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  place-items: center;
+  border: 3px solid #818cf8;
+  border-radius: 50%;
+  color: #1e1b4b;
+  font-size: 1.75rem;
+  background: linear-gradient(145deg, #ffffff, #e0e7ff);
+  box-shadow: 0 0.75rem 1.5rem rgb(15 23 42 / 24%),
+    0 0 0 0.25rem rgb(129 140 248 / 16%);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 1rem 1.75rem rgb(15 23 42 / 28%),
+    0 0 0 0.35rem rgb(129 140 248 / 20%);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .theme-toggle {
+    right: 0.85rem;
+    bottom: 0.85rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 1.5rem;
+  }
+}

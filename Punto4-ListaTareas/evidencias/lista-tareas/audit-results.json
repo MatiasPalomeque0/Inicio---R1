@@ -1,0 +1,686 @@
+{
+  "generatedAt": "2026-11-03T17:02:48.821Z",
+  "baseUrl": "http://127.0.0.1:5176/",
+  "storageKey": "r1-punto4-tareas",
+  "viewports": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1440
+    ]
+  ],
+  "functional": {
+    "checks": [
+      {
+        "number": 1,
+        "requirement": "Agregar una tarea válida",
+        "evidence": "Playwright functional check #1",
+        "status": "APROBADO"
+      },
+      {
+        "number": 2,
+        "requirement": "Agregar varias tareas",
+        "evidence": "Playwright functional check #2",
+        "status": "APROBADO"
+      },
+      {
+        "number": 3,
+        "requirement": "Rechazar un campo vacío",
+        "evidence": "Playwright functional check #3",
+        "status": "APROBADO"
+      },
+      {
+        "number": 4,
+        "requirement": "Rechazar entradas compuestas únicamente por espacios",
+        "evidence": "Playwright functional check #4",
+        "status": "APROBADO"
+      },
+      {
+        "number": 5,
+        "requirement": "Normalizar espacios consecutivos y extremos",
+        "evidence": "Playwright functional check #5",
+        "status": "APROBADO"
+      },
+      {
+        "number": 6,
+        "requirement": "Rechazar textos de más de 120 caracteres",
+        "evidence": "Playwright functional check #6",
+        "status": "APROBADO"
+      },
+      {
+        "number": 7,
+        "requirement": "Aceptar tildes, ñ, emojis y Unicode",
+        "evidence": "Playwright functional check #7",
+        "status": "APROBADO"
+      },
+      {
+        "number": 8,
+        "requirement": "Permitir descripciones repetidas con IDs diferentes",
+        "evidence": "Playwright functional check #8",
+        "status": "APROBADO"
+      },
+      {
+        "number": 9,
+        "requirement": "Evitar duplicación accidental por un mismo envío",
+        "evidence": "Playwright functional check #9",
+        "status": "APROBADO"
+      },
+      {
+        "number": 10,
+        "requirement": "Abrir correctamente la confirmación de eliminación",
+        "evidence": "Playwright functional check #10",
+        "status": "APROBADO"
+      },
+      {
+        "number": 11,
+        "requirement": "Cancelar la eliminación sin modificar datos",
+        "evidence": "Playwright functional check #11",
+        "status": "APROBADO"
+      },
+      {
+        "number": 12,
+        "requirement": "Confirmar la eliminación",
+        "evidence": "Playwright functional check #12",
+        "status": "APROBADO"
+      },
+      {
+        "number": 13,
+        "requirement": "Eliminar únicamente la tarea seleccionada",
+        "evidence": "Playwright functional check #13",
+        "status": "APROBADO"
+      },
+      {
+        "number": 14,
+        "requirement": "Persistir la eliminación después de recargar",
+        "evidence": "Playwright functional check #14",
+        "status": "APROBADO"
+      },
+      {
+        "number": 15,
+        "requirement": "Abrir el formulario de edición",
+        "evidence": "Playwright functional check #15",
+        "status": "APROBADO"
+      },
+      {
+        "number": 16,
+        "requirement": "Mostrar los datos actuales al editar",
+        "evidence": "Playwright functional check #16",
+        "status": "APROBADO"
+      },
+      {
+        "number": 17,
+        "requirement": "Guardar una modificación válida",
+        "evidence": "Playwright functional check #17",
+        "status": "APROBADO"
+      },
+      {
+        "number": 18,
+        "requirement": "Rechazar modificaciones inválidas",
+        "evidence": "Playwright functional check #18",
+        "status": "APROBADO"
+      },
+      {
+        "number": 19,
+        "requirement": "Cancelar una edición sin guardar cambios",
+        "evidence": "Playwright functional check #19",
+        "status": "APROBADO"
+      },
+      {
+        "number": 20,
+        "requirement": "Conservar el ID original durante la edición",
+        "evidence": "Playwright functional check #20",
+        "status": "APROBADO"
+      },
+      {
+        "number": 21,
+        "requirement": "Conservar el estado completado o pendiente durante la edición",
+        "evidence": "Playwright functional check #21",
+        "status": "APROBADO"
+      },
+      {
+        "number": 22,
+        "requirement": "Persistir la modificación después de recargar",
+        "evidence": "Playwright functional check #22",
+        "status": "APROBADO"
+      },
+      {
+        "number": 23,
+        "requirement": "Mostrar todas las tareas existentes",
+        "evidence": "Playwright functional check #23",
+        "status": "APROBADO"
+      },
+      {
+        "number": 24,
+        "requirement": "Mostrar correctamente el estado vacío",
+        "evidence": "Playwright functional check #24",
+        "status": "APROBADO"
+      },
+      {
+        "number": 25,
+        "requirement": "Mantener el orden de creación",
+        "evidence": "Playwright functional check #25",
+        "status": "APROBADO"
+      },
+      {
+        "number": 26,
+        "requirement": "Evitar duplicaciones accidentales en la interfaz",
+        "evidence": "Playwright functional check #26",
+        "status": "APROBADO"
+      },
+      {
+        "number": 27,
+        "requirement": "Marcar una tarea como completada",
+        "evidence": "Playwright functional check #27",
+        "status": "APROBADO"
+      },
+      {
+        "number": 28,
+        "requirement": "Desmarcar una tarea para volver a pendiente",
+        "evidence": "Playwright functional check #28",
+        "status": "APROBADO"
+      },
+      {
+        "number": 29,
+        "requirement": "Cambiar el estado sin afectar las demás tareas",
+        "evidence": "Playwright functional check #29",
+        "status": "APROBADO"
+      },
+      {
+        "number": 30,
+        "requirement": "Persistir completar y reabrir después de recargar",
+        "evidence": "Playwright functional check #30",
+        "status": "APROBADO"
+      },
+      {
+        "number": 31,
+        "requirement": "Recuperar tareas después de F5",
+        "evidence": "Playwright functional check #31",
+        "status": "APROBADO"
+      },
+      {
+        "number": 32,
+        "requirement": "Recuperar tareas en una nueva sesión con el mismo perfil",
+        "evidence": "Playwright functional check #32",
+        "status": "APROBADO"
+      },
+      {
+        "number": 33,
+        "requirement": "Manejar correctamente el almacenamiento vacío",
+        "evidence": "Playwright functional check #33",
+        "status": "APROBADO"
+      },
+      {
+        "number": 34,
+        "requirement": "Manejar JSON corrupto sin sobrescribirlo silenciosamente",
+        "evidence": "Playwright functional check #34",
+        "status": "APROBADO"
+      },
+      {
+        "number": 35,
+        "requirement": "Manejar datos estructuralmente inválidos y recuperar los válidos",
+        "evidence": "Playwright functional check #35",
+        "status": "APROBADO"
+      },
+      {
+        "number": 36,
+        "requirement": "Informar errores de escritura en localStorage",
+        "evidence": "Playwright functional check #36",
+        "status": "APROBADO"
+      },
+      {
+        "number": 37,
+        "requirement": "No compartir almacenamiento ni datos con R2",
+        "evidence": "Playwright functional check #37",
+        "status": "APROBADO"
+      }
+    ],
+    "consoleErrors": [],
+    "failedRequests": [],
+    "expectedChecks": 37
+  },
+  "limits": [
+    {
+      "name": "Texto de un carácter",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Texto de exactamente 120 caracteres",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Texto de 121 caracteres",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Espacios extremos y consecutivos",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Unicode, emojis y descripciones repetidas",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Lista de 100 tareas y rendimiento de renderizado",
+      "status": "APROBADO",
+      "elapsedMs": 524
+    },
+    {
+      "name": "Lista de 500 tareas y rendimiento de renderizado",
+      "status": "APROBADO",
+      "elapsedMs": 519
+    }
+  ],
+  "visual": [
+    {
+      "viewport": "320x568",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\320x568-light.png"
+    },
+    {
+      "viewport": "320x568",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\320x568-dark.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\360x640-light.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\360x640-dark.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\390x844-light.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\390x844-dark.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\768x1024-light.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\768x1024-dark.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1024x768-light.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1024x768-dark.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1366x768-light.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1366x768-dark.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1920x1080-light.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\1920x1080-dark.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 6.230147600728982
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\2560x1440-light.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "items": 10,
+        "checkboxesInside": true,
+        "actionButtonsInside": true,
+        "actionButtonCount": 20,
+        "themeInside": true,
+        "floatersAvoidTasks": true,
+        "minContrast": 5.823323012447617
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\lista-tareas\\2560x1440-dark.png"
+    }
+  ]
+}

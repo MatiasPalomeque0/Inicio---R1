@@ -1,0 +1,203 @@
+/* Layout general: cada ejercicio se presenta como una seccion de pantalla completa. */
+.app {
+  min-height: 100vh;
+  padding-top: 4rem;
+  overflow: hidden;
+}
+
+/* El fondo de cada trabajo se define por separado para facilitar su identificacion. */
+.inicio,
+.seccion-hola-mundo,
+.seccion-tarjeta,
+.seccion-contador,
+.seccion-tareas,
+.seccion-formulario {
+  display: grid;
+  width: 100%;
+  min-height: calc(100vh - 4rem);
+  place-items: center;
+  scroll-margin-top: 5rem;
+}
+
+.inicio {
+  align-content: center;
+  justify-items: center;
+  gap: 1.5rem;
+  padding: clamp(5rem, 10vw, 8rem) clamp(1rem, 4vw, 3rem);
+  color: #ffffff;
+  text-align: center;
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 52%, #c4b5fd 100%);
+}
+
+/* Cada ejercicio hijo ya administra su propio espaciado. Al quitar el
+   padding externo se eliminan las bandas laterales entre fondos. */
+.seccion-hola-mundo,
+.seccion-tarjeta,
+.seccion-contador,
+.seccion-tareas,
+.seccion-formulario {
+  padding: 0;
+  align-items: stretch;
+}
+
+.seccion-hola-mundo {
+  background: linear-gradient(135deg, #f5f3ff 0%, #ddd6fe 100%);
+}
+
+.seccion-tarjeta {
+  background: linear-gradient(135deg, #ede9fe 0%, #c4b5fd 100%);
+}
+
+.seccion-contador {
+  background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+}
+
+.seccion-tareas {
+  align-items: center;
+  background: linear-gradient(135deg, #eef2ff 0%, #ddd6fe 100%);
+}
+
+.seccion-formulario {
+  background: linear-gradient(135deg, #f5f3ff 0%, #e0e7ff 100%);
+}
+
+.task-manager-preview {
+  align-self: center;
+  width: min(calc(100% - 2rem), 72rem);
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  box-shadow: 0 1.25rem 3rem rgb(15 23 42 / 12%);
+}
+
+.task-manager-preview h2 {
+  margin: 0.4rem 0 1rem;
+  color: var(--color-text);
+  font-size: clamp(2rem, 6vw, 4rem);
+  letter-spacing: -0.06em;
+}
+
+.task-manager-preview p:not(.etiqueta) {
+  max-width: 48rem;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.task-manager-preview > div {
+  max-width: 60rem;
+}
+
+.task-manager-preview .boton {
+  margin-top: 1.5rem;
+}
+
+.tarjeta-manager-cta {
+  width: min(100% - 2rem, 64rem);
+  margin: 0 auto 3rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  text-align: center;
+  box-shadow: 0 1rem 2rem rgb(49 46 129 / 10%);
+}
+
+.tarjeta-manager-cta h2 {
+  margin: .4rem 0;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+}
+
+.tarjeta-manager-cta .boton {
+  margin-top: 1rem;
+}
+
+.etiqueta {
+  margin: 0;
+  color: #ddd6fe;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.inicio h1 {
+  max-width: 12ch;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(3rem, 10vw, 7rem);
+  line-height: 0.98;
+  letter-spacing: -0.07em;
+}
+
+.descripcion {
+  max-width: 48rem;
+  margin: 0;
+  color: #ede9fe;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 1rem 1.6rem;
+  border: 2px solid #4f46e5;
+  border-radius: 999px;
+  color: #ffffff;
+  font-weight: 800;
+  text-decoration: none;
+  background: #4f46e5;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.boton:hover {
+  transform: translateY(-2px);
+  background: #4338ca;
+  box-shadow: 0 0.75rem 1.5rem rgb(79 70 229 / 25%);
+}
+
+.boton:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 4px;
+}
+
+:root[data-theme="dark"] .etiqueta {
+  color: #a5b4fc;
+}
+
+@media (max-width: 480px) {
+  .inicio {
+    min-height: calc(100vh - 4rem);
+    padding: 4.5rem 1rem;
+  }
+
+  .seccion-hola-mundo,
+  .seccion-tarjeta,
+  .seccion-contador,
+  .seccion-tareas,
+  .seccion-formulario {
+    min-height: calc(100vh - 4rem);
+    padding: 0;
+  }
+
+  .task-manager-preview {
+    width: calc(100% - 1.5rem);
+    padding: 1.5rem 1.15rem;
+    border-radius: 1rem;
+  }
+
+  .task-manager-preview h2 {
+    font-size: clamp(2rem, 12vw, 3rem);
+  }
+
+  .task-manager-preview .boton {
+    width: 100%;
+    text-align: center;
+  }
+}

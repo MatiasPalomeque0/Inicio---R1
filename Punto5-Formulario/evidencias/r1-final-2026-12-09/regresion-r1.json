@@ -1,0 +1,195 @@
+{
+  "pruebas": [
+    {
+      "puerto": 5201,
+      "nombre": "Cinco estilos verdes y regreso al primero · light",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Unidad fija, colores de signo, reinicio y tema · light",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Guardar, editar, duplicado, avatar y eliminación roja · light",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Confirmación roja con filtros, cancelación y baja persistida · light",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Cinco estilos verdes y regreso al primero · dark",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Unidad fija, colores de signo, reinicio y tema · dark",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Guardar, editar, duplicado, avatar y eliminación roja · dark",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Confirmación roja con filtros, cancelación y baja persistida · dark",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · light · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · light · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · light · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · dark · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · dark · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5201,
+      "nombre": "Navbar, paleta y diseño común · dark · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · light · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · light · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · light · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · dark · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · dark · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5202,
+      "nombre": "Navbar, paleta y diseño común · dark · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · light · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · light · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · light · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · dark · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · dark · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5203,
+      "nombre": "Navbar, paleta y diseño común · dark · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · light · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · light · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · light · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · dark · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · dark · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5204,
+      "nombre": "Navbar, paleta y diseño común · dark · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · light · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · light · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · light · 1366 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · dark · 320 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · dark · 390 px",
+      "resultado": "aprobado"
+    },
+    {
+      "puerto": 5205,
+      "nombre": "Navbar, paleta y diseño común · dark · 1366 px",
+      "resultado": "aprobado"
+    }
+  ],
+  "errores": []
+}

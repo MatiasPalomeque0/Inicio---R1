@@ -1,0 +1,1759 @@
+{
+  "generatedAt": "2026-11-02T06:21:51.688Z",
+  "baseUrl": "http://127.0.0.1:5175/",
+  "viewports": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1440
+    ]
+  ],
+  "visual": [
+    {
+      "viewport": "320x568",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 270,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 295,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 270,
+          "clientWidth": 270,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 98,
+          "top": 367.796875,
+          "right": 222,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 98,
+            "top": 367.796875,
+            "right": 154,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 166,
+            "top": 367.796875,
+            "right": 222,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 264,
+          "top": 512,
+          "right": 308,
+          "bottom": 556,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 264,
+          "top": 464,
+          "right": 308,
+          "bottom": 508,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 568
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\320x568-light.png"
+    },
+    {
+      "viewport": "320x568",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 270,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 295,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 270,
+          "clientWidth": 270,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 98,
+          "top": 367.796875,
+          "right": 222,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 98,
+            "top": 367.796875,
+            "right": 154,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 166,
+            "top": 367.796875,
+            "right": 222,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 264,
+          "top": 512,
+          "right": 308,
+          "bottom": 556,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 264,
+          "top": 464,
+          "right": 308,
+          "bottom": 508,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 568
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\320x568-dark.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 310,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 335,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 310,
+          "clientWidth": 310,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 118,
+          "top": 367.796875,
+          "right": 242,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 118,
+            "top": 367.796875,
+            "right": 174,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 186,
+            "top": 367.796875,
+            "right": 242,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 304,
+          "top": 584,
+          "right": 348,
+          "bottom": 628,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 304,
+          "top": 536,
+          "right": 348,
+          "bottom": 580,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 640
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\360x640-light.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 310,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 335,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 310,
+          "clientWidth": 310,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 118,
+          "top": 367.796875,
+          "right": 242,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 118,
+            "top": 367.796875,
+            "right": 174,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 186,
+            "top": 367.796875,
+            "right": 242,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 304,
+          "top": 584,
+          "right": 348,
+          "bottom": 628,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 304,
+          "top": 536,
+          "right": 348,
+          "bottom": 580,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 640
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\360x640-dark.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 340,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 365,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 340,
+          "clientWidth": 340,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 133,
+          "top": 367.796875,
+          "right": 257,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 133,
+            "top": 367.796875,
+            "right": 189,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 201,
+            "top": 367.796875,
+            "right": 257,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 334,
+          "top": 788,
+          "right": 378,
+          "bottom": 832,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 334,
+          "top": 740,
+          "right": 378,
+          "bottom": 784,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 844
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\390x844-light.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 340,
+          "height": 61.59375,
+          "left": 25,
+          "top": 282.203125,
+          "right": 365,
+          "bottom": 343.796875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 340,
+          "clientWidth": 340,
+          "scrollHeight": 67,
+          "clientHeight": 62
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 124,
+          "height": 56,
+          "left": 133,
+          "top": 367.796875,
+          "right": 257,
+          "bottom": 423.796875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 124,
+          "clientWidth": 124,
+          "scrollHeight": 56,
+          "clientHeight": 56
+        },
+        "actionButtons": [
+          {
+            "width": 56,
+            "height": 56,
+            "left": 133,
+            "top": 367.796875,
+            "right": 189,
+            "bottom": 423.796875
+          },
+          {
+            "width": 56,
+            "height": 56,
+            "left": 201,
+            "top": 367.796875,
+            "right": 257,
+            "bottom": 423.796875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 44,
+          "height": 44,
+          "left": 334,
+          "top": 788,
+          "right": 378,
+          "bottom": 832,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 44,
+          "height": 44,
+          "left": 334,
+          "top": 740,
+          "right": 378,
+          "bottom": 784,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 42,
+          "clientWidth": 42,
+          "scrollHeight": 42,
+          "clientHeight": 42
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 844
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\390x844-dark.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 657.21875,
+          "height": 84.46875,
+          "left": 55.390625,
+          "top": 351.6875,
+          "right": 712.609375,
+          "bottom": 436.15625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 657,
+          "clientWidth": 657,
+          "scrollHeight": 93,
+          "clientHeight": 84
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 312,
+          "top": 464.15625,
+          "right": 456,
+          "bottom": 528.15625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 312,
+            "top": 464.15625,
+            "right": 376,
+            "bottom": 528.15625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 392,
+            "top": 464.15625,
+            "right": 456,
+            "bottom": 528.15625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 704,
+          "top": 960,
+          "right": 752,
+          "bottom": 1008,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 704,
+          "top": 908,
+          "right": 752,
+          "bottom": 956,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1024
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\768x1024-light.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 657.21875,
+          "height": 84.46875,
+          "left": 55.390625,
+          "top": 351.6875,
+          "right": 712.609375,
+          "bottom": 436.15625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 657,
+          "clientWidth": 657,
+          "scrollHeight": 93,
+          "clientHeight": 84
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 312,
+          "top": 464.15625,
+          "right": 456,
+          "bottom": 528.15625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 312,
+            "top": 464.15625,
+            "right": 376,
+            "bottom": 528.15625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 392,
+            "top": 464.15625,
+            "right": 456,
+            "bottom": 528.15625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 704,
+          "top": 960,
+          "right": 752,
+          "bottom": 1008,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 704,
+          "top": 908,
+          "right": 752,
+          "bottom": 956,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1024
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\768x1024-dark.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 887.625,
+          "height": 112.640625,
+          "left": 68.1875,
+          "top": 351.375,
+          "right": 955.8125,
+          "bottom": 464.015625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 888,
+          "clientWidth": 888,
+          "scrollHeight": 124,
+          "clientHeight": 113
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 440,
+          "top": 492.015625,
+          "right": 584,
+          "bottom": 556.015625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 440,
+            "top": 492.015625,
+            "right": 504,
+            "bottom": 556.015625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 520,
+            "top": 492.015625,
+            "right": 584,
+            "bottom": 556.015625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 960,
+          "top": 704,
+          "right": 1008,
+          "bottom": 752,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 960,
+          "top": 652,
+          "right": 1008,
+          "bottom": 700,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 768
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1024x768-light.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 887.625,
+          "height": 112.640625,
+          "left": 68.1875,
+          "top": 351.375,
+          "right": 955.8125,
+          "bottom": 464.015625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 888,
+          "clientWidth": 888,
+          "scrollHeight": 124,
+          "clientHeight": 113
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 440,
+          "top": 492.015625,
+          "right": 584,
+          "bottom": 556.015625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 440,
+            "top": 492.015625,
+            "right": 504,
+            "bottom": 556.015625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 520,
+            "top": 492.015625,
+            "right": 584,
+            "bottom": 556.015625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 960,
+          "top": 704,
+          "right": 1008,
+          "bottom": 752,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 960,
+          "top": 652,
+          "right": 1008,
+          "bottom": 700,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 768
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1024x768-dark.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 116,
+          "top": 373,
+          "right": 1250,
+          "bottom": 496.1875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 611,
+          "top": 524.1875,
+          "right": 755,
+          "bottom": 588.1875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 611,
+            "top": 524.1875,
+            "right": 675,
+            "bottom": 588.1875
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 691,
+            "top": 524.1875,
+            "right": 755,
+            "bottom": 588.1875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 1302,
+          "top": 704,
+          "right": 1350,
+          "bottom": 752,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 1302,
+          "top": 652,
+          "right": 1350,
+          "bottom": 700,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 768
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1366x768-light.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 116,
+          "top": 373,
+          "right": 1250,
+          "bottom": 496.1875,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 611,
+          "top": 524.1875,
+          "right": 755,
+          "bottom": 588.1875,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 611,
+            "top": 524.1875,
+            "right": 675,
+            "bottom": 588.1875
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 691,
+            "top": 524.1875,
+            "right": 755,
+            "bottom": 588.1875
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 1302,
+          "top": 704,
+          "right": 1350,
+          "bottom": 752,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 1302,
+          "top": 652,
+          "right": 1350,
+          "bottom": 700,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 768
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1366x768-dark.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 393,
+          "top": 398.703125,
+          "right": 1527,
+          "bottom": 521.890625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 888,
+          "top": 549.890625,
+          "right": 1032,
+          "bottom": 613.890625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 888,
+            "top": 549.890625,
+            "right": 952,
+            "bottom": 613.890625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 968,
+            "top": 549.890625,
+            "right": 1032,
+            "bottom": 613.890625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 1856,
+          "top": 1016,
+          "right": 1904,
+          "bottom": 1064,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 1856,
+          "top": 964,
+          "right": 1904,
+          "bottom": 1012,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1080
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1920x1080-light.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 393,
+          "top": 398.703125,
+          "right": 1527,
+          "bottom": 521.890625,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 888,
+          "top": 549.890625,
+          "right": 1032,
+          "bottom": 613.890625,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 888,
+            "top": 549.890625,
+            "right": 952,
+            "bottom": 613.890625
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 968,
+            "top": 549.890625,
+            "right": 1032,
+            "bottom": 613.890625
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 1856,
+          "top": 1016,
+          "right": 1904,
+          "bottom": 1064,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 1856,
+          "top": 964,
+          "right": 1904,
+          "bottom": 1012,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1080
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\1920x1080-dark.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 713,
+          "top": 411.90625,
+          "right": 1847,
+          "bottom": 535.09375,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 1208,
+          "top": 563.09375,
+          "right": 1352,
+          "bottom": 627.09375,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 1208,
+            "top": 563.09375,
+            "right": 1272,
+            "bottom": 627.09375
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 1288,
+            "top": 563.09375,
+            "right": 1352,
+            "bottom": 627.09375
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 2496,
+          "top": 1376,
+          "right": 2544,
+          "bottom": 1424,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 2496,
+          "top": 1324,
+          "right": 2544,
+          "bottom": 1372,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1440
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\2560x1440-light.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "elementOverflows": [],
+        "value": {
+          "width": 1134,
+          "height": 123.1875,
+          "left": 713,
+          "top": 411.90625,
+          "right": 1847,
+          "bottom": 535.09375,
+          "position": "static",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 1134,
+          "clientWidth": 1134,
+          "scrollHeight": 136,
+          "clientHeight": 123
+        },
+        "valueInside": true,
+        "actions": {
+          "width": 144,
+          "height": 64,
+          "left": 1208,
+          "top": 563.09375,
+          "right": 1352,
+          "bottom": 627.09375,
+          "position": "static",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 144,
+          "clientWidth": 144,
+          "scrollHeight": 64,
+          "clientHeight": 64
+        },
+        "actionButtons": [
+          {
+            "width": 64,
+            "height": 64,
+            "left": 1208,
+            "top": 563.09375,
+            "right": 1272,
+            "bottom": 627.09375
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "left": 1288,
+            "top": 563.09375,
+            "right": 1352,
+            "bottom": 627.09375
+          }
+        ],
+        "actionButtonsUsable": true,
+        "valueFits": true,
+        "theme": {
+          "width": 48,
+          "height": 48,
+          "left": 2496,
+          "top": 1376,
+          "right": 2544,
+          "bottom": 1424,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "themeInside": true,
+        "scrollTop": {
+          "width": 48,
+          "height": 48,
+          "left": 2496,
+          "top": 1324,
+          "right": 2544,
+          "bottom": 1372,
+          "position": "fixed",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "0",
+          "scrollWidth": 46,
+          "clientWidth": 46,
+          "scrollHeight": 46,
+          "clientHeight": 46
+        },
+        "scrollTopHidden": true,
+        "scrollHeight": 1440
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\contador-punto3\\2560x1440-dark.png"
+    }
+  ],
+  "functional": {
+    "checks": [
+      {
+        "name": "Valor inicial cero y solo dos acciones del contador",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Incrementar y decrementar una unidad",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Valores negativos y pulsaciones consecutivas",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Valores grandes sin corte ni overflow",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Tema manual y persistencia",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Teclado y foco visible",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Volver arriba aparece y devuelve al inicio",
+        "status": "APROBADO"
+      },
+      {
+        "name": "Volver arriba permanece oculto sin desplazamiento suficiente",
+        "status": "APROBADO"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  }
+}

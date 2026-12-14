@@ -1,0 +1,32 @@
+/*
+ * Archivo: TarjetasListado.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto2-TarjetaPresentacion.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.tarjetas-listado {
+  min-width: 0;
+}
+
+#titulo-listado-tarjetas {
+  margin: 0 0 1rem;
+  font-size: 1.3rem;
+  letter-spacing: -0.025em;
+}
+
+.tarjetas-listado__grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.tarjetas-listado__vacio {
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px dashed var(--r1-panel-border);
+  border-radius: 1.25rem;
+  color: var(--r1-text-secondary);
+  background: var(--r1-surface);
+}
+

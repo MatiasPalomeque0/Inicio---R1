@@ -1,0 +1,484 @@
+/* La lista ocupa toda la seccion; las tarjetas internas conservan contraste. */
+.lista-tareas {
+  width: 100%;
+  max-width: 96rem;
+  min-height: calc(100vh - 4rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 8vw, 6rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.lista-tareas__encabezado {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.lista-tareas__etiqueta {
+  margin: 0 0 0.75rem;
+  color: var(--color-accent-text);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lista-tareas h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.lista-tareas__introduccion {
+  max-width: 46rem;
+  margin: 1rem 0 0;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+}
+
+/* Indicadores calculados a partir del arreglo de tareas. */
+.lista-tareas__resumen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.lista-tareas__resumen div {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  border-left: 4px solid #7c3aed;
+  background: var(--color-surface);
+}
+
+.lista-tareas__resumen strong {
+  color: #4f46e5;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.lista-tareas__resumen span {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.lista-tareas__formulario {
+  max-width: 60rem;
+  margin-top: 2rem;
+}
+
+.lista-tareas__contador-caracteres {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--color-muted);
+  text-align: right;
+}
+
+.lista-tareas__limpiar {
+  padding: 0.7rem 1rem;
+  border: 1px solid #dc2626;
+  border-radius: 0.7rem;
+  color: #b91c1c;
+  font: inherit;
+  font-weight: 800;
+  background: transparent;
+  cursor: pointer;
+}
+
+.lista-tareas__limpiar:hover:not(:disabled) {
+  color: #ffffff;
+  background: #dc2626;
+}
+
+.lista-tareas__limpiar:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.lista-tareas__formulario label,
+.lista-tareas__edicion label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.lista-tareas__entrada {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.lista-tareas__entrada input {
+  min-width: 0;
+  flex: 1;
+  padding: 0.8rem 0.9rem;
+  border: 2px solid #99f6e4;
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  font: inherit;
+  background: var(--color-input);
+}
+
+.lista-tareas__entrada input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.lista-tareas__boton {
+  padding: 0.8rem 1rem;
+  border: 2px solid #059669;
+  border-radius: 0.75rem;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  background: #059669;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.lista-tareas__boton:hover {
+  transform: translateY(-2px);
+  background: #047857;
+}
+
+.lista-tareas__boton:focus-visible,
+.lista-tareas__completar:focus-visible,
+.lista-tareas__accion:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.lista-tareas__boton--secundario {
+  border-color: #94a3b8;
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+.lista-tareas__boton--secundario:hover {
+  background: var(--color-page);
+}
+
+.lista-tareas__error {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+  line-height: 1.5;
+  background: #fef2f2;
+}
+
+.lista-tareas__herramientas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 70rem;
+  margin-top: 1.5rem;
+}
+
+.lista-tareas__herramientas > label {
+  display: grid;
+  flex: 1 1 18rem;
+  gap: 0.45rem;
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.lista-tareas__herramientas input {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 2px solid #99f6e4;
+  border-radius: 0.7rem;
+  color: var(--color-text);
+  font: inherit;
+  background: var(--color-input);
+}
+
+.lista-tareas__herramientas input:focus-visible,
+.lista-tareas__filtro:focus-visible,
+.lista-tareas__limpiar:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.lista-tareas__filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lista-tareas__filtro {
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #6366f1;
+  border-radius: 999px;
+  color: #4338ca;
+  font: inherit;
+  font-weight: 800;
+  background: transparent;
+  cursor: pointer;
+}
+
+.lista-tareas__filtro--activo,
+.lista-tareas__filtro:hover {
+  color: #ffffff;
+  background: #4f46e5;
+}
+
+.lista-tareas__listado {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 70rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-tareas__item {
+  padding: 1rem;
+  border: 1px solid #a7f3d0;
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  background: var(--color-page);
+}
+
+.lista-tareas__contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.lista-tareas__texto {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+}
+
+.lista-tareas__texto > span {
+  overflow-wrap: anywhere;
+}
+
+.lista-tareas__texto time {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.lista-tareas__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.lista-tareas__check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.lista-tareas__check-label input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #059669;
+}
+
+.lista-tareas__completar {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #059669;
+  border-radius: 50%;
+  color: #047857;
+  font: inherit;
+  font-size: 1.35rem;
+  font-weight: 800;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.lista-tareas__completar:hover {
+  color: #ffffff;
+  background: #059669;
+}
+
+.lista-tareas__accion {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid;
+  border-radius: 0.5rem;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.lista-tareas__accion--editar {
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.lista-tareas__accion--editar:hover {
+  color: #ffffff;
+  background: #2563eb;
+}
+
+.lista-tareas__accion--eliminar {
+  border-color: #dc2626;
+  color: #b91c1c;
+}
+
+.lista-tareas__accion--eliminar:hover {
+  color: #ffffff;
+  background: #dc2626;
+}
+
+.lista-tareas__item--completada span {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+.lista-tareas__item--completada .lista-tareas__texto time {
+  text-decoration: none;
+}
+
+.lista-tareas__vacio {
+  max-width: 70rem;
+  margin: 1.75rem 0 0;
+  padding: 1.25rem;
+  border: 1px dashed #818cf8;
+  border-radius: 0.75rem;
+  color: var(--color-muted);
+  background: rgb(255 255 255 / 40%);
+}
+
+:root[data-theme="dark"] .lista-tareas__resumen div {
+  background: #1e293b;
+}
+
+:root[data-theme="dark"] .lista-tareas__resumen strong {
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .lista-tareas__herramientas input,
+:root[data-theme="dark"] .lista-tareas__vacio {
+  border-color: #64748b;
+  color: #f8fafc;
+  background: #0f172a;
+}
+
+:root[data-theme="dark"] .lista-tareas__filtro {
+  border-color: #a5b4fc;
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .lista-tareas__filtro--activo,
+:root[data-theme="dark"] .lista-tareas__filtro:hover {
+  color: #1e1b4b;
+  background: #c4b5fd;
+}
+
+:root[data-theme="dark"] .lista-tareas__completar {
+  border-color: #6ee7b7;
+  color: #a7f3d0;
+}
+
+:root[data-theme="dark"] .lista-tareas__limpiar {
+  border-color: #f87171;
+  color: #fecaca;
+}
+
+:root[data-theme="dark"] .lista-tareas__accion--editar {
+  border-color: #60a5fa;
+  color: #bfdbfe;
+}
+
+:root[data-theme="dark"] .lista-tareas__accion--eliminar {
+  border-color: #f87171;
+  color: #fecaca;
+}
+
+@media (max-width: 560px) {
+  .lista-tareas {
+    padding: 2rem 1rem;
+  }
+
+  .lista-tareas__resumen {
+    gap: 0.5rem;
+  }
+
+  .lista-tareas__resumen div {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .lista-tareas__resumen strong {
+    font-size: 1.5rem;
+  }
+
+  .lista-tareas__resumen span {
+    font-size: 0.75rem;
+  }
+
+  .lista-tareas__contenido,
+  .lista-tareas__entrada {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .lista-tareas__encabezado {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .lista-tareas__limpiar {
+    width: 100%;
+  }
+
+  .lista-tareas__herramientas {
+    align-items: stretch;
+  }
+
+  .lista-tareas__filtros {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lista-tareas__filtro {
+    padding-inline: 0.35rem;
+    font-size: 0.78rem;
+  }
+
+  .lista-tareas__boton {
+    width: 100%;
+  }
+
+  .lista-tareas__acciones {
+    justify-content: stretch;
+  }
+
+  .lista-tareas__completar {
+    align-self: center;
+  }
+
+  .lista-tareas__accion {
+    flex: 1;
+  }
+}

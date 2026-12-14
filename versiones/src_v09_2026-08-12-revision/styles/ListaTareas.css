@@ -1,0 +1,208 @@
+.lista-tareas {
+  width: min(100%, 72rem);
+  min-height: min(70vh, 42rem);
+  padding: clamp(2rem, 8vw, 6rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+  box-shadow: 0 1.5rem 4rem rgb(6 78 59 / 12%);
+}
+
+.lista-tareas h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.lista-tareas__formulario {
+  margin-top: 2rem;
+}
+
+.lista-tareas__formulario label,
+.lista-tareas__edicion label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.lista-tareas__entrada {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.lista-tareas__entrada input {
+  min-width: 0;
+  flex: 1;
+  padding: 0.8rem 0.9rem;
+  border: 2px solid #99f6e4;
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  font: inherit;
+  background: var(--color-input);
+}
+
+.lista-tareas__entrada input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.lista-tareas__boton {
+  padding: 0.8rem 1rem;
+  border: 2px solid #059669;
+  border-radius: 0.75rem;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  background: #059669;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.lista-tareas__boton:hover {
+  transform: translateY(-2px);
+  background: #047857;
+}
+
+.lista-tareas__boton:focus-visible,
+.lista-tareas__completar:focus-visible,
+.lista-tareas__accion:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.lista-tareas__boton--secundario {
+  border-color: #94a3b8;
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+.lista-tareas__boton--secundario:hover {
+  background: var(--color-page);
+}
+
+.lista-tareas__error {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+  line-height: 1.5;
+  background: #fef2f2;
+}
+
+.lista-tareas__listado {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-tareas__item {
+  padding: 1rem;
+  border: 1px solid #a7f3d0;
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  background: var(--color-page);
+}
+
+.lista-tareas__contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.lista-tareas__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.lista-tareas__completar {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #059669;
+  border-radius: 50%;
+  color: #047857;
+  font: inherit;
+  font-size: 1.35rem;
+  font-weight: 800;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.lista-tareas__completar:hover {
+  color: #ffffff;
+  background: #059669;
+}
+
+.lista-tareas__accion {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid;
+  border-radius: 0.5rem;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.lista-tareas__accion--editar {
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.lista-tareas__accion--editar:hover {
+  color: #ffffff;
+  background: #2563eb;
+}
+
+.lista-tareas__accion--eliminar {
+  border-color: #dc2626;
+  color: #b91c1c;
+}
+
+.lista-tareas__accion--eliminar:hover {
+  color: #ffffff;
+  background: #dc2626;
+}
+
+.lista-tareas__item--completada span {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+@media (max-width: 560px) {
+  .lista-tareas__contenido,
+  .lista-tareas__entrada {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .lista-tareas__boton {
+    width: 100%;
+  }
+
+  .lista-tareas__acciones {
+    justify-content: stretch;
+  }
+
+  .lista-tareas__completar {
+    align-self: center;
+  }
+
+  .lista-tareas__accion {
+    flex: 1;
+  }
+}

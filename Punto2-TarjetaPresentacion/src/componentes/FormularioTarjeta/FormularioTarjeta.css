@@ -1,0 +1,127 @@
+/*
+ * Archivo: FormularioTarjeta.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto2-TarjetaPresentacion.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.formulario-tarjeta {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.formulario-tarjeta h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.3rem;
+  letter-spacing: -0.025em;
+}
+
+.formulario-tarjeta form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.formulario-tarjeta__campo {
+  display: grid;
+  min-width: 0;
+  gap: 0.4rem;
+}
+
+.formulario-tarjeta__campo label {
+  font-weight: 700;
+}
+
+.formulario-tarjeta__campo input:not([type="file"]) {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-text);
+  background: var(--r1-field-bg);
+}
+
+.formulario-tarjeta__campo input::placeholder {
+  color: var(--r1-text-secondary);
+}
+
+.formulario-tarjeta__campo input[aria-invalid="true"] {
+  border: 1px solid var(--r1-danger-text);
+  box-shadow: inset 0 0 0 1px var(--r1-danger-text);
+}
+
+.formulario-tarjeta__campo input[aria-invalid="true"]:focus-visible {
+  outline-color: var(--r1-danger-text);
+}
+
+.formulario-tarjeta__campo input[type="file"] {
+  width: 100%;
+  min-width: 0;
+  color: var(--r1-text-secondary);
+  font-size: 0.9rem;
+}
+
+.formulario-tarjeta input::file-selector-button {
+  margin-inline-end: 0.65rem;
+}
+
+.formulario-tarjeta__ayuda,
+.formulario-tarjeta__error {
+  color: var(--r1-text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.formulario-tarjeta__error {
+  color: var(--r1-danger-text);
+  font-weight: 700;
+}
+
+.formulario-tarjeta__error-guardado {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--r1-danger-text);
+  border-inline-start-width: 3px;
+  border-radius: 0.7rem;
+  color: var(--r1-danger-text);
+  background: var(--r1-danger-soft);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.formulario-tarjeta__campo button {
+  justify-self: start;
+}
+
+.formulario-tarjeta__previa {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.formulario-tarjeta__vista-previa {
+  display: block;
+  width: 4.5rem;
+  aspect-ratio: 1;
+}
+
+img.formulario-tarjeta__vista-previa {
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.7rem;
+  background: var(--r1-field-bg);
+  object-fit: contain;
+}
+
+.formulario-tarjeta__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.25rem;
+}
+
+.formulario-tarjeta button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+

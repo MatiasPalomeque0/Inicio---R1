@@ -1,0 +1,105 @@
+.hola-mundo {
+  display: grid;
+  width: min(100%, 72rem);
+  min-height: min(70vh, 42rem);
+  align-content: center;
+  justify-items: center;
+  padding: clamp(2.5rem, 8vw, 6rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  text-align: center;
+  background: var(--color-surface);
+  box-shadow: 0 1.5rem 4rem rgb(49 46 129 / 12%);
+  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease;
+}
+
+.hola-mundo__etiqueta {
+  margin: 0 0 1rem;
+  color: #4f46e5;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hola-mundo h2 {
+  margin: 0;
+  color: #1e1b4b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3rem, 9vw, 7rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  transition: color 220ms ease, font-family 220ms ease, letter-spacing 220ms ease;
+}
+
+.hola-mundo__descripcion {
+  max-width: 42rem;
+  margin: 1.5rem auto 0;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+}
+
+.hola-mundo__boton-estilo {
+  margin-top: 2rem;
+  padding: 0.9rem 1.3rem;
+  border: 2px solid #4f46e5;
+  border-radius: 0.8rem;
+  color: #4f46e5;
+  font: inherit;
+  font-weight: 800;
+  background: transparent;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.hola-mundo__boton-estilo:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+  background: #4f46e5;
+}
+
+.hola-mundo__boton-estilo:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+.hola-mundo--alternativo {
+  border-color: #f59e0b;
+  background: linear-gradient(135deg, #fff7ed, #fffbeb);
+}
+
+.hola-mundo--alternativo h2 {
+  color: #b45309;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(2.75rem, 8vw, 6.5rem);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.hola-mundo--alternativo .hola-mundo__etiqueta {
+  color: #b45309;
+}
+
+.hola-mundo--alternativo .hola-mundo__boton-estilo {
+  border-color: #b45309;
+  color: #b45309;
+}
+
+.hola-mundo--alternativo .hola-mundo__boton-estilo:hover {
+  color: #ffffff;
+  background: #b45309;
+}
+
+:root[data-theme="dark"] .hola-mundo h2 {
+  color: #f8fafc;
+}
+
+:root[data-theme="dark"] .hola-mundo--alternativo {
+  background: #292524;
+}
+
+:root[data-theme="dark"] .hola-mundo--alternativo h2,
+:root[data-theme="dark"] .hola-mundo--alternativo .hola-mundo__etiqueta {
+  color: #fbbf24;
+}

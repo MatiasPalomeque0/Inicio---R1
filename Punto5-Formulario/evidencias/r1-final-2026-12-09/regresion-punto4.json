@@ -1,0 +1,137 @@
+{
+  "base": "http://localhost:5204/",
+  "casos": [
+    {
+      "nombre": "Creación, pegado masivo, teclado, descarte, Unicode y contenido literal",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Seis transiciones, filtros combinados, completadas contraídas y edición sin cambios",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Medianoche abierta y fechas de entrega en America/Argentina/Buenos_Aires",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Medianoche abierta y fechas de entrega en America/Los_Angeles",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Dos pestañas, altas simultáneas, edición independiente y rechazo de borradores vencidos",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Exportación vacía y filtrada, ida y vuelta, reemplazo vacío y recuperación del respaldo",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Un respaldo local restaura los duplicados históricos exactos; un archivo distinto no los introduce",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Colisiones, reimportación idéntica, duplicados y descarte de archivos en el navegador",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Lectura bloqueada, escritura fallida, restauración del servicio y falla de reemplazo",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Cambiar de tema dentro de creación, edición e importación sin perder estado",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Flujo móvil con teclado y ciclo de importación y eliminación",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Siete anchos, dos temas, zoom emulado y modales desplazables",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Mismo perfil persistente después de cerrar y volver a abrir Chromium",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Ciclos con 0, 1, 10, 100, 500 y 1000 tareas",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Liberación de URLs temporales tras descargas repetidas",
+      "resultado": "aprobado"
+    }
+  ],
+  "tiempos": [
+    {
+      "tareas": 0,
+      "recarga": 45,
+      "buscar": 14,
+      "filtrar": 5,
+      "contraer": 30,
+      "exportar": 86,
+      "importar": 79
+    },
+    {
+      "tareas": 1,
+      "recarga": 39,
+      "buscar": 11,
+      "filtrar": 4,
+      "contraer": 32,
+      "mover": 26,
+      "editar": 119,
+      "eliminar": 109,
+      "exportar": 78,
+      "importar": 79
+    },
+    {
+      "tareas": 10,
+      "recarga": 45,
+      "buscar": 12,
+      "filtrar": 5,
+      "contraer": 31,
+      "mover": 22,
+      "editar": 118,
+      "eliminar": 109,
+      "exportar": 79,
+      "importar": 77
+    },
+    {
+      "tareas": 100,
+      "recarga": 96,
+      "buscar": 18,
+      "filtrar": 5,
+      "contraer": 64,
+      "mover": 17,
+      "editar": 131,
+      "eliminar": 125,
+      "exportar": 86,
+      "importar": 120
+    },
+    {
+      "tareas": 500,
+      "recarga": 252,
+      "buscar": 30,
+      "filtrar": 4,
+      "contraer": 91,
+      "mover": 53,
+      "editar": 248,
+      "eliminar": 202,
+      "exportar": 135,
+      "importar": 240
+    },
+    {
+      "tareas": 1000,
+      "recarga": 419,
+      "buscar": 59,
+      "filtrar": 4,
+      "contraer": 130,
+      "mover": 108,
+      "editar": 491,
+      "eliminar": 399,
+      "exportar": 150,
+      "importar": 597
+    }
+  ],
+  "errores": []
+}

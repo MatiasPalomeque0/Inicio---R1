@@ -1,0 +1,79 @@
+.card-manager {
+  min-height: calc(100vh - 4rem);
+  padding: 5.25rem clamp(1rem, 4vw, 3rem) 4rem;
+  color: var(--color-text);
+  background: linear-gradient(135deg, var(--color-page), color-mix(in srgb, var(--color-page) 70%, #c4b5fd));
+}
+
+.card-manager__header, .card-manager__page, .card-manager__notices { width: min(100%, 78rem); margin-inline: auto; }
+.card-manager__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+.card-manager__eyebrow { margin: 0 0 .35rem; color: var(--color-accent-text); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.card-manager__brand { margin: 0; font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 850; letter-spacing: -.04em; }
+.card-manager__back-link { color: var(--color-accent-text); font-weight: 750; text-decoration: none; }
+.card-manager__back-link:hover { text-decoration: underline; }
+.card-manager__notices { margin-bottom: 1rem; }
+.card-manager__notice { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 .75rem; padding: .85rem 1rem; border: 1px solid var(--color-border); border-radius: .8rem; color: var(--color-text); background: var(--color-surface); }
+.card-manager__notice--info { border-color: #93c5fd; color: #1e40af; background: #eff6ff; }
+.card-manager__notice--error { border-color: #fca5a5; color: #991b1b; background: #fef2f2; }
+.card-manager__notice button { border: 0; color: inherit; font-size: 1.25rem; background: transparent; cursor: pointer; }
+.card-manager__page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem; }
+.card-manager__page h1 { margin: 0; color: var(--color-text); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; letter-spacing: -.06em; overflow-wrap: anywhere; }
+.card-manager__lead { max-width: 48rem; margin: .85rem 0 0; color: var(--color-muted); line-height: 1.65; }
+.card-manager__button { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; gap: .35rem; padding: .7rem 1rem; border: 1px solid transparent; border-radius: .7rem; font: inherit; font-weight: 800; line-height: 1.2; text-decoration: none; cursor: pointer; transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.card-manager__button:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 .5rem 1rem rgb(15 23 42 / 12%); }
+.card-manager__button:focus-visible, .card-manager__field input:focus-visible, .card-manager__field textarea:focus-visible, .card-manager__field select:focus-visible, .card-manager__delete-link:focus-visible, .card-manager__inline-button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.card-manager__button:disabled { cursor: not-allowed; opacity: .6; }
+.card-manager__button--primary { color: #fff; background: #4f46e5; }
+.card-manager__button--primary:hover:not(:disabled) { background: #4338ca; }
+.card-manager__button--secondary { border-color: var(--color-accent-border); color: var(--color-accent-text); background: var(--color-surface); }
+.card-manager__button--ghost { border-color: var(--color-border); color: var(--color-muted); background: transparent; }
+.card-manager__button--danger, .card-manager__delete-link { border-color: #fca5a5; color: #b91c1c; background: #fff1f2; }
+.card-manager__toolbar { display: flex; align-items: flex-end; gap: 1rem; margin-bottom: 1rem; padding: 1rem; border: 1px solid var(--color-border); border-radius: 1rem; background: color-mix(in srgb, var(--color-surface) 85%, transparent); }
+.card-manager__field { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: .45rem; color: var(--color-text); font-size: .85rem; font-weight: 800; }
+.card-manager__field--compact { max-width: 15rem; flex: 0 1 15rem; }
+.card-manager__field input, .card-manager__field textarea, .card-manager__field select { width: 100%; min-width: 0; padding: .72rem .8rem; border: 1px solid var(--color-border); border-radius: .65rem; color: var(--color-text); font: inherit; background: var(--color-input); }
+.card-manager__field textarea { resize: vertical; }
+.card-manager__field small { color: var(--color-muted); font-weight: 500; text-align: right; }
+.card-manager__count { margin: 0 0 1rem; color: var(--color-muted); font-size: .9rem; }
+.card-manager__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; align-items: start; }
+.card-manager__visual-card { min-width: 0; padding: .85rem; border: 1px solid var(--color-border); border-radius: 1rem; background: var(--color-surface); box-shadow: 0 .75rem 1.8rem rgb(15 23 42 / 9%); }
+.card-manager__visual-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+.card-manager__visual-actions .card-manager__button { flex: 1; min-width: 7rem; font-size: .82rem; }
+.card-manager__delete-link { display: block; width: 100%; margin-top: .5rem; padding: .55rem .8rem; border: 1px solid #fca5a5; border-radius: .65rem; font: inherit; font-size: .82rem; font-weight: 750; cursor: pointer; }
+.card-manager__empty { padding: clamp(2rem, 6vw, 4rem); border: 1px dashed var(--color-border); border-radius: 1rem; text-align: center; background: color-mix(in srgb, var(--color-surface) 82%, transparent); }
+.card-manager__empty h2, .card-manager__empty h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2.4rem); }
+.card-manager__empty p { margin: .8rem 0 1.4rem; color: var(--color-muted); }
+.card-manager__form-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(18rem, .85fr); gap: 1.5rem; align-items: start; }
+.card-manager__form, .card-manager__preview, .card-manager__detail { padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--color-border); border-radius: 1rem; background: var(--color-surface); box-shadow: 0 .75rem 1.8rem rgb(15 23 42 / 8%); }
+.card-manager__field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.card-manager__field--wide { grid-column: 1 / -1; }
+.card-manager__field-error { color: #b91c1c; font-size: .8rem; font-weight: 700; line-height: 1.35; }
+.card-manager__inline-button { align-self: start; width: max-content; padding: .45rem .7rem; border: 1px solid var(--color-border); border-radius: .55rem; color: var(--color-accent-text); font: inherit; font-size: .8rem; font-weight: 750; background: transparent; cursor: pointer; }
+.card-manager__actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.2rem; }
+.card-manager__actions .card-manager__button { flex: 1; min-width: 9rem; }
+.card-manager__warning, .card-manager__form-message, .card-manager__success { margin: 1rem 0 0; padding: .8rem 1rem; border-left: 4px solid #d97706; color: #92400e; background: #fffbeb; line-height: 1.45; }
+.card-manager__form-message { border-color: #dc2626; color: #991b1b; background: #fef2f2; }
+.card-manager__success { border-color: #16a34a; color: #166534; background: #f0fdf4; }
+.card-manager__preview > .card-manager__eyebrow { margin-bottom: .7rem; }
+.card-manager__detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, .8fr); gap: 1.5rem; }
+.card-manager__contact { display: grid; grid-template-columns: max-content 1fr; align-content: start; gap: .75rem 1rem; margin: 0; color: var(--color-text); line-height: 1.5; }
+.card-manager__contact dt { color: var(--color-muted); font-size: .8rem; font-weight: 800; }
+.card-manager__contact dd { min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.card-manager__contact a { color: var(--color-accent-text); }
+
+.tarjeta-presentacion--visual { display: block; width: 100%; min-height: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.tarjeta-presentacion--visual .tarjeta-presentacion__vista { grid-template-columns: 5rem minmax(0, 1fr); gap: .8rem; align-items: center; }
+.tarjeta-presentacion--visual .tarjeta-presentacion__imagen { width: 5rem; }
+.tarjeta-presentacion--visual h2 { font-size: clamp(1.2rem, 3vw, 1.55rem); letter-spacing: -.04em; }
+.tarjeta-presentacion--visual .tarjeta-presentacion__profesion { margin-top: .3rem; font-size: .9rem; }
+.tarjeta-presentacion--visual .tarjeta-presentacion__descripcion { display: -webkit-box; margin-top: .5rem; overflow: hidden; font-size: .85rem; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.tarjeta-presentacion--visual .tarjeta-presentacion__etiqueta { margin-bottom: .25rem; font-size: .62rem; letter-spacing: .08em; }
+
+:root[data-theme="dark"] .card-manager__notice--info { color: #bfdbfe; background: #172554; }
+:root[data-theme="dark"] .card-manager__notice--error, :root[data-theme="dark"] .card-manager__form-message { color: #fecaca; background: #450a0a; }
+:root[data-theme="dark"] .card-manager__warning { color: #fde68a; background: #451a03; }
+:root[data-theme="dark"] .card-manager__success { color: #bbf7d0; background: #052e16; }
+:root[data-theme="dark"] .card-manager__button--danger, :root[data-theme="dark"] .card-manager__delete-link { color: #fecaca; background: #450a0a; }
+
+@media (max-width: 800px) { .card-manager__form-layout, .card-manager__detail { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .card-manager { padding: 5rem .8rem 2.5rem; } .card-manager__header, .card-manager__page-heading, .card-manager__toolbar { align-items: stretch; flex-direction: column; } .card-manager__field--compact { max-width: none; flex-basis: auto; } .card-manager__field-grid { grid-template-columns: 1fr; } .card-manager__field--wide { grid-column: auto; } .card-manager__page-heading .card-manager__button { width: 100%; } .card-manager__actions { flex-direction: column; } .card-manager__actions .card-manager__button { width: 100%; } .card-manager__contact { grid-template-columns: 1fr; gap: .2rem; } }

@@ -1,0 +1,42 @@
+# Dependencias instaladas del frontend.
+Frontend/node_modules/
+
+# Dependencias de los cinco proyectos independientes.
+Punto1-HolaMundo/node_modules/
+Punto2-TarjetaPresentacion/node_modules/
+Punto3-Contador/node_modules/
+Punto4-ListaTareas/node_modules/
+Punto5-Formulario/node_modules/
+
+# Compilación y cachés generados por Vite.
+Frontend/dist/
+Frontend/.vite/
+Frontend/coverage/
+
+# Builds y coberturas de los proyectos independientes.
+Punto1-HolaMundo/dist/
+Punto2-TarjetaPresentacion/dist/
+Punto3-Contador/dist/
+Punto4-ListaTareas/dist/
+Punto5-Formulario/dist/
+Punto1-HolaMundo/coverage/
+Punto2-TarjetaPresentacion/coverage/
+Punto3-Contador/coverage/
+Punto4-ListaTareas/coverage/
+Punto5-Formulario/coverage/
+
+# Archivos locales y variables de entorno.
+.env
+.env.*
+!.env.example
+
+# Logs de npm.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Metadatos generados por el compilador de TypeScript.
+**/*.tsbuildinfo
+
+# Entorno local utilizado únicamente para la auditoría visual con Playwright.
+.audit-playwright/

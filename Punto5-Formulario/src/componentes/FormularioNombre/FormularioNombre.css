@@ -1,0 +1,115 @@
+/*
+ * Archivo: FormularioNombre.css.
+ * Proyecto: C:\Users\matia\OneDrive\Desktop\Inicio - R1\Punto5-Formulario.
+ * Propósito: Define la presentación visual y los estados de la interfaz del módulo.
+ * Responsabilidad: mantener esta unidad visual separada de la lógica.
+ * Relación: se importa desde los componentes o páginas del módulo.
+ */
+.formulario {
+  min-width: 0;
+  padding: clamp(1rem, 5vw, 1.75rem);
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 1.15rem;
+  background: var(--r1-surface);
+  box-shadow: var(--r1-panel-shadow);
+}
+
+.formulario form {
+  display: grid;
+  gap: 1rem;
+}
+
+.formulario__campo {
+  display: grid;
+  min-width: 0;
+  gap: 0.4rem;
+}
+
+.formulario label {
+  font-weight: 700;
+}
+
+.formulario input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-text);
+  background: var(--r1-field-bg);
+}
+
+.formulario input::placeholder {
+  color: var(--r1-text-secondary);
+}
+
+.formulario input[aria-invalid="true"] {
+  border-color: var(--r1-danger-text);
+  box-shadow: inset 0 0 0 1px var(--r1-danger-text);
+}
+
+.formulario input[aria-invalid="true"]:focus-visible {
+  outline-color: var(--r1-danger-text);
+}
+
+.formulario__error {
+  margin: 0;
+  color: var(--r1-danger-text);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.formulario__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.formulario button {
+  flex: 1 1 8rem;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--r1-button-border);
+  border-radius: 0.7rem;
+  color: var(--r1-button-text);
+  background: var(--r1-field-bg);
+  font-weight: 700;
+}
+
+.formulario .formulario__saludar {
+  background: var(--r1-button-bg);
+}
+
+.formulario button:hover {
+  background: var(--r1-button-hover);
+}
+
+.formulario__mensaje {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin: 1.15rem 0 0;
+  padding: 0.85rem;
+  border: 1px solid var(--r1-panel-border);
+  border-radius: 0.7rem;
+  color: var(--r1-text);
+  background: var(--r1-button-bg);
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.formulario__mensaje span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.formulario__mensaje svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  margin-top: 0.16rem;
+  color: var(--r1-primary);
+}
+

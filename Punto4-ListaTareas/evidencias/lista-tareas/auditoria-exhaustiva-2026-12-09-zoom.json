@@ -1,0 +1,186 @@
+[
+  {
+    "base": "http://localhost:5204/",
+    "nivel": 100,
+    "aplicado": 1,
+    "claro": {
+      "width": 1350,
+      "content": 1350,
+      "dialogo": {
+        "izq": 419,
+        "der": 931
+      },
+      "factor": 1
+    },
+    "oscuro": {
+      "width": 1350,
+      "content": 1350,
+      "dialogo": {
+        "izq": 419,
+        "der": 931
+      },
+      "factor": 1
+    }
+  },
+  {
+    "base": "http://localhost:5204/",
+    "nivel": 125,
+    "aplicado": 1.25,
+    "claro": {
+      "width": 1080,
+      "content": 1080,
+      "dialogo": {
+        "izq": 284,
+        "der": 796
+      },
+      "factor": 1.25
+    },
+    "oscuro": {
+      "width": 1080,
+      "content": 1080,
+      "dialogo": {
+        "izq": 284,
+        "der": 796
+      },
+      "factor": 1.25
+    }
+  },
+  {
+    "base": "http://localhost:5204/",
+    "nivel": 150,
+    "aplicado": 1.5,
+    "claro": {
+      "width": 900,
+      "content": 900,
+      "dialogo": {
+        "izq": 194,
+        "der": 706
+      },
+      "factor": 1.5
+    },
+    "oscuro": {
+      "width": 900,
+      "content": 900,
+      "dialogo": {
+        "izq": 194,
+        "der": 706
+      },
+      "factor": 1.5
+    }
+  },
+  {
+    "base": "http://localhost:5204/",
+    "nivel": 200,
+    "aplicado": 2,
+    "claro": {
+      "width": 675,
+      "content": 675,
+      "dialogo": {
+        "izq": 82,
+        "der": 594
+      },
+      "factor": 2
+    },
+    "oscuro": {
+      "width": 675,
+      "content": 675,
+      "dialogo": {
+        "izq": 82,
+        "der": 594
+      },
+      "factor": 2
+    }
+  },
+  {
+    "base": "http://127.0.0.1:6204/",
+    "nivel": 100,
+    "aplicado": 1,
+    "claro": {
+      "width": 1350,
+      "content": 1350,
+      "dialogo": {
+        "izq": 419,
+        "der": 931
+      },
+      "factor": 1
+    },
+    "oscuro": {
+      "width": 1350,
+      "content": 1350,
+      "dialogo": {
+        "izq": 419,
+        "der": 931
+      },
+      "factor": 1
+    }
+  },
+  {
+    "base": "http://127.0.0.1:6204/",
+    "nivel": 125,
+    "aplicado": 1.25,
+    "claro": {
+      "width": 1080,
+      "content": 1080,
+      "dialogo": {
+        "izq": 284,
+        "der": 796
+      },
+      "factor": 1.25
+    },
+    "oscuro": {
+      "width": 1080,
+      "content": 1080,
+      "dialogo": {
+        "izq": 284,
+        "der": 796
+      },
+      "factor": 1.25
+    }
+  },
+  {
+    "base": "http://127.0.0.1:6204/",
+    "nivel": 150,
+    "aplicado": 1.5,
+    "claro": {
+      "width": 900,
+      "content": 900,
+      "dialogo": {
+        "izq": 194,
+        "der": 706
+      },
+      "factor": 1.5
+    },
+    "oscuro": {
+      "width": 900,
+      "content": 900,
+      "dialogo": {
+        "izq": 194,
+        "der": 706
+      },
+      "factor": 1.5
+    }
+  },
+  {
+    "base": "http://127.0.0.1:6204/",
+    "nivel": 200,
+    "aplicado": 2,
+    "claro": {
+      "width": 675,
+      "content": 675,
+      "dialogo": {
+        "izq": 82,
+        "der": 594
+      },
+      "factor": 2
+    },
+    "oscuro": {
+      "width": 675,
+      "content": 675,
+      "dialogo": {
+        "izq": 82,
+        "der": 594
+      },
+      "factor": 2
+    }
+  }
+]

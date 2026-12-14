@@ -1,0 +1,318 @@
+{
+  "url": "http://127.0.0.1:6205/",
+  "checks": [
+    {
+      "nombre": "Inicio vacío, controles exactos, foco con Tab y Shift+Tab, Enter y Espacio",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza vacío y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza espacios y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza tabulación y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza invisible y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza números latinos y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza números Unicode y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza solo números y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza símbolos y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza emoji y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza separadores repetidos y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza 51 caracteres y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza HTML y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Rechaza JavaScript como texto y conserva la entrada",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Pegado con controles y pegado masivo simulado con 3000 caracteres",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Acepta compuestos, Unicode, tildes, guiones, apóstrofes y longitud 50",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Dos temas, reenvío, saludo anterior, borrador, errores y reinicio completo",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 00:00",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 05:59",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 06:00",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 11:59",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 12:00",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 19:59",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 20:00",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Límite local 23:59",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Tres iconos distintos, ocultos para lectores de pantalla",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Cambio de hora y de día sin recarga, con el tema elegido intacto",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Mismo instante UTC en America/Argentina/Buenos_Aires",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Mismo instante UTC en America/Los_Angeles",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Mismo instante UTC en Asia/Tokyo",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 320 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 320 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 360 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 360 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 390 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 390 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 768 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 768 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1024 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1024 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1366 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1366 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1920 px light",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Diseño y contraste 1920 px dark",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "Recarga, cierre y reapertura conservan solo el tema",
+      "resultado": "aprobado"
+    },
+    {
+      "nombre": "El formulario y el tema funcionan sin acceso a localStorage",
+      "resultado": "aprobado"
+    }
+  ],
+  "diseno": [
+    {
+      "tema": "light",
+      "ancho": 320,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 320,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 320,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 320,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 360,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 360,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 360,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 360,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 390,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 390,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 390,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 390,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 768,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 768,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 768,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 768,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 1024,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1024,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 1024,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1024,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 1366,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1366,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 1366,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1366,
+      "texto": true,
+      "contraste": 6.490667688221321
+    },
+    {
+      "tema": "light",
+      "ancho": 1920,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1920,
+      "texto": true,
+      "contraste": 6.661007751192689
+    },
+    {
+      "tema": "dark",
+      "ancho": 1920,
+      "cabe": true,
+      "superpuestos": false,
+      "documento": 1920,
+      "texto": true,
+      "contraste": 6.490667688221321
+    }
+  ],
+  "errores": []
+}

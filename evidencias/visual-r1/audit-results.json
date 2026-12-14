@@ -1,0 +1,2480 @@
+{
+  "generatedAt": "2026-11-02T06:08:00.468Z",
+  "results": [
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "320x568",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\320x568-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "320x568",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\320x568-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "360x640",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\360x640-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "360x640",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\360x640-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "375x667",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\375x667-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "375x667",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\375x667-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "360x800",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\360x800-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "360x800",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\360x800-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "390x844",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\390x844-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "390x844",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\390x844-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "768x1024",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\768x1024-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "768x1024",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\768x1024-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "1366x768",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\1366x768-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "1366x768",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\1366x768-dark.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "1920x1080",
+      "theme": "light",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 7.242510935504382,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\1920x1080-light.png"
+    },
+    {
+      "project": "Punto1-HolaMundo",
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "title": "R1 · Hola Mundo",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 9.621269976593094,
+        "lowContrast": []
+      },
+      "interactiveCount": 8,
+      "focusTargets": [
+        "select#color-texto.",
+        "select#color-fondo.",
+        "select#tamano-fuente.",
+        "select#familia-fuente.",
+        "select#alineacion-texto.",
+        "select#estilo-visual.",
+        "button#.theme-toggle",
+        "body#.",
+        "select#color-texto.",
+        "select#color-fondo."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto1-HolaMundo\\1920x1080-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "320x568",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\320x568-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "320x568",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\320x568-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "360x640",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\360x640-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "360x640",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\360x640-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "375x667",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\375x667-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "375x667",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\375x667-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "360x800",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\360x800-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "360x800",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\360x800-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "390x844",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\390x844-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "390x844",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\390x844-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "768x1024",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\768x1024-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "768x1024",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\768x1024-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "1366x768",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\1366x768-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "1366x768",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.scroll-to-top scroll-to-top--visible",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\1366x768-dark.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "1920x1080",
+      "theme": "light",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 4.758842787868666,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\1920x1080-light.png"
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "title": "R1 · Tarjeta de presentación",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 6.4700447145121895,
+        "lowContrast": []
+      },
+      "interactiveCount": 10,
+      "focusTargets": [
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido.",
+        "input#tarjeta-profesion.",
+        "input#tarjeta-imagen.",
+        "input#tarjeta-archivo.",
+        "button#.",
+        "button#.",
+        "button#.tarjeta__eliminar",
+        "button#.theme-toggle",
+        "body#.",
+        "input#tarjeta-nombre.",
+        "input#tarjeta-apellido."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto2-TarjetaPresentacion\\1920x1080-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "320x568",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\320x568-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "320x568",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\320x568-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "360x640",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\360x640-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "360x640",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\360x640-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "375x667",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\375x667-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "375x667",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\375x667-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "360x800",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\360x800-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "360x800",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\360x800-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "390x844",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\390x844-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "390x844",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\390x844-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "768x1024",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\768x1024-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "768x1024",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\768x1024-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "1366x768",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\1366x768-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "1366x768",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\1366x768-dark.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "1920x1080",
+      "theme": "light",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\1920x1080-light.png"
+    },
+    {
+      "project": "Punto3-Contador",
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "title": "R1 · Contador",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.698586217871195,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "button#.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "button#.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto3-Contador\\1920x1080-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "320x568",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\320x568-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "320x568",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\320x568-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "360x640",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\360x640-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "360x640",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\360x640-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "375x667",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\375x667-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "375x667",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\375x667-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "360x800",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\360x800-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "360x800",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\360x800-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "390x844",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\390x844-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "390x844",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\390x844-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "768x1024",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\768x1024-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "768x1024",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\768x1024-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "1366x768",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\1366x768-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "1366x768",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\1366x768-dark.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "1920x1080",
+      "theme": "light",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\1920x1080-light.png"
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "title": "R1 · Lista de tareas",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.483924052498799,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nueva-tarea.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nueva-tarea.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto4-ListaTareas\\1920x1080-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "320x568",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\320x568-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "320x568",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 320,
+      "viewportWidth": 320,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\320x568-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "360x640",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\360x640-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "360x640",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\360x640-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "375x667",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\375x667-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "375x667",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\375x667-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "360x800",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\360x800-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "360x800",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 360,
+      "viewportWidth": 360,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\360x800-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "390x844",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\390x844-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "390x844",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\390x844-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "768x1024",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\768x1024-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "768x1024",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\768x1024-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "1366x768",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\1366x768-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "1366x768",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1366,
+      "viewportWidth": 1366,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\1366x768-dark.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "1920x1080",
+      "theme": "light",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\1920x1080-light.png"
+    },
+    {
+      "project": "Punto5-Formulario",
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "title": "R1 · Formulario simple",
+      "themeApplied": true,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "elementOverflows": [],
+      "contrast": {
+        "minimumRatio": 5.178415705888697,
+        "lowContrast": []
+      },
+      "interactiveCount": 4,
+      "focusTargets": [
+        "input#nombre.",
+        "button#.",
+        "button#.theme-toggle",
+        "body#.",
+        "input#nombre.",
+        "button#."
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\visual-r1\\Punto5-Formulario\\1920x1080-dark.png"
+    }
+  ],
+  "functional": [
+    {
+      "project": "Punto1-HolaMundo",
+      "checks": [
+        {
+          "name": "Tema manual y control volver arriba",
+          "passed": true
+        },
+        {
+          "name": "Hola Mundo con experimentación CSS",
+          "passed": true
+        },
+        {
+          "name": "Hola Mundo responsive en combinaciones permitidas",
+          "passed": true
+        },
+        {
+          "name": "Hola Mundo mantiene palabras completas",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "project": "Punto2-TarjetaPresentacion",
+      "checks": [
+        {
+          "name": "Tema manual y control volver arriba",
+          "passed": true
+        },
+        {
+          "name": "ABML, validación y Props",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "project": "Punto3-Contador",
+      "checks": [
+        {
+          "name": "Tema manual y control volver arriba",
+          "passed": true
+        },
+        {
+          "name": "Contador negativo sin reinicio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "project": "Punto4-ListaTareas",
+      "checks": [
+        {
+          "name": "Tema manual y control volver arriba",
+          "passed": true
+        },
+        {
+          "name": "Lista sin eliminación ni estadísticas",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "project": "Punto5-Formulario",
+      "checks": [
+        {
+          "name": "Tema manual y control volver arriba",
+          "passed": true
+        },
+        {
+          "name": "Formulario controlado y validado",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

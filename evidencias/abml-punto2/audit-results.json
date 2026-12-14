@@ -1,0 +1,1684 @@
+{
+  "generatedAt": "2026-11-03T17:12:44.819Z",
+  "baseUrl": "http://127.0.0.1:5174/",
+  "checks": [
+    {
+      "number": 1,
+      "name": "Crear tarjeta con los cuatro datos",
+      "status": "APROBADO"
+    },
+    {
+      "number": 2,
+      "name": "Alta visible inmediatamente",
+      "status": "APROBADO"
+    },
+    {
+      "number": 3,
+      "name": "Crear segunda tarjeta sin perder la primera",
+      "status": "APROBADO"
+    },
+    {
+      "number": 4,
+      "name": "Rechazar campos vacíos",
+      "status": "APROBADO"
+    },
+    {
+      "number": 5,
+      "name": "Rechazar valores compuestos solo por espacios",
+      "status": "APROBADO"
+    },
+    {
+      "number": 6,
+      "name": "Aceptar imágenes válidas y rechazar imágenes inválidas",
+      "status": "APROBADO"
+    },
+    {
+      "number": 7,
+      "name": "Visualizar todas las tarjetas creadas",
+      "status": "APROBADO"
+    },
+    {
+      "number": 8,
+      "name": "Cada tarjeta muestra datos e imagen",
+      "status": "APROBADO"
+    },
+    {
+      "number": 9,
+      "name": "Cada tarjeta tiene Editar y Eliminar",
+      "status": "APROBADO"
+    },
+    {
+      "number": 10,
+      "name": "No hay tarjetas duplicadas accidentalmente",
+      "status": "APROBADO"
+    },
+    {
+      "number": 11,
+      "name": "Las imágenes conservan proporciones",
+      "status": "APROBADO"
+    },
+    {
+      "number": 12,
+      "name": "Editar abre el formulario correcto",
+      "status": "APROBADO"
+    },
+    {
+      "number": 13,
+      "name": "Edición muestra los datos actuales",
+      "status": "APROBADO"
+    },
+    {
+      "number": 14,
+      "name": "Modificar nombre",
+      "status": "APROBADO"
+    },
+    {
+      "number": 15,
+      "name": "Modificar profesión",
+      "status": "APROBADO"
+    },
+    {
+      "number": 16,
+      "name": "Modificar imagen",
+      "status": "APROBADO"
+    },
+    {
+      "number": 17,
+      "name": "Cancelar edición conserva datos originales",
+      "status": "APROBADO"
+    },
+    {
+      "number": 18,
+      "name": "Editar una tarjeta no altera las demás",
+      "status": "APROBADO"
+    },
+    {
+      "number": 19,
+      "name": "Eliminar solicita confirmación",
+      "status": "APROBADO"
+    },
+    {
+      "number": 20,
+      "name": "Cancelar eliminación conserva la tarjeta",
+      "status": "APROBADO"
+    },
+    {
+      "number": 21,
+      "name": "Confirmar elimina solo la tarjeta elegida",
+      "status": "APROBADO"
+    },
+    {
+      "number": 22,
+      "name": "Las demás tarjetas permanecen",
+      "status": "APROBADO"
+    },
+    {
+      "number": 23,
+      "name": "Eliminar todas muestra estado vacío",
+      "status": "APROBADO"
+    },
+    {
+      "number": 24,
+      "name": "Persistir dos altas después de recargar",
+      "status": "APROBADO"
+    },
+    {
+      "number": 25,
+      "name": "Persistir una modificación después de recargar",
+      "status": "APROBADO"
+    },
+    {
+      "number": 26,
+      "name": "Persistir una baja después de recargar",
+      "status": "APROBADO"
+    },
+    {
+      "number": 27,
+      "name": "Persistir una imagen local después de recargar",
+      "status": "APROBADO"
+    },
+    {
+      "number": 28,
+      "name": "Diseño correcto en escritorio",
+      "status": "APROBADO"
+    },
+    {
+      "number": 29,
+      "name": "Listado responsive sin overflow móvil",
+      "status": "APROBADO"
+    },
+    {
+      "number": 30,
+      "name": "Formulario usable en móvil",
+      "status": "APROBADO"
+    },
+    {
+      "number": 31,
+      "name": "Botón de tema visible y funcional",
+      "status": "APROBADO"
+    },
+    {
+      "number": 32,
+      "name": "Preferencia de tema persistente",
+      "status": "APROBADO"
+    },
+    {
+      "number": 33,
+      "name": "Volver arriba aparece y funciona",
+      "status": "APROBADO"
+    },
+    {
+      "number": 34,
+      "name": "Controles flotantes no se superponen con acciones",
+      "status": "APROBADO"
+    }
+  ],
+  "robustness": [
+    {
+      "name": "Nombres largos y caracteres especiales",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Imagen segura que no carga",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Datos corruptos en localStorage",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Identificadores únicos y doble confirmación",
+      "status": "APROBADO"
+    }
+  ],
+  "visual": [
+    {
+      "width": 320,
+      "height": 568,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 55.53125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\320x568-light.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 55.53125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\320x568-dark.png"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\360x640-light.png"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\360x640-dark.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\390x844-light.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\390x844-dark.png"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 15.984375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\768x1024-light.png"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 15.984375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 27.765625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\768x1024-dark.png"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 64.21875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1024x768-light.png"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 64.21875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 31.96875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 32.109375
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1024x768-dark.png"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 85.65625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 16.21875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1366x768-light.png"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 85.65625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 16.21875
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 42.828125
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1366x768-dark.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 87.8125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 45.5625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1920x1080-light.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 87.8125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 45.5625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\1920x1080-dark.png"
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "colorScheme": "light",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 87.8125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 46
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\2560x1440-light.png"
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "colorScheme": "dark",
+      "overflow": {
+        "document": true,
+        "elements": true
+      },
+      "cardLayout": [
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 87.8125
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 46
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        },
+        {
+          "titleNotClipped": true,
+          "naturalWordWrapping": true,
+          "imageProportioned": true,
+          "imageUsesContain": true,
+          "buttonsInside": true,
+          "titleSize": 43.90625
+        }
+      ],
+      "imageShapes": {
+        "horizontal": true,
+        "vertical": true,
+        "square": true
+      },
+      "floatingVisible": true,
+      "keyboardNavigable": true,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\abml-punto2\\2560x1440-dark.png"
+    }
+  ]
+}

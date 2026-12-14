@@ -1,0 +1,344 @@
+/* Superficie principal del ejercicio de formulario. */
+.formulario-simple {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(20rem, 32rem);
+  align-items: center;
+  width: 100%;
+  max-width: 96rem;
+  min-height: calc(100vh - 4rem);
+  gap: clamp(2rem, 8vw, 8rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 8vw, 6rem);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.formulario-simple__encabezado {
+  min-width: 0;
+}
+
+.formulario-simple__etiqueta {
+  margin: 0 0 0.75rem;
+  color: #c2410c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.formulario-simple h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.formulario-simple__introduccion {
+  max-width: 46rem;
+  margin: 1rem 0 0;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+}
+
+/* Estos pasos agregan contexto visual sin cambiar la logica del formulario. */
+.formulario-simple__puntos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.formulario-simple__puntos div {
+  padding: 1rem;
+  border-left: 4px solid #6366f1;
+  background: var(--color-page);
+}
+
+.formulario-simple__puntos span {
+  color: #4f46e5;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.formulario-simple__puntos p {
+  margin: 0.5rem 0 0;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.formulario-simple__formulario {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  box-shadow: 0 1rem 2rem rgb(154 52 18 / 12%);
+  backdrop-filter: blur(12px);
+}
+
+.formulario-simple__formulario-encabezado {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.formulario-simple__formulario-encabezado h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: -0.04em;
+}
+
+.formulario-simple__formulario-encabezado p {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.formulario-simple__vista-etiqueta {
+  margin: 0;
+  color: #c2410c;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.formulario-simple__formulario label {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.formulario-simple__formulario > label::after {
+  color: #c2410c;
+  content: " *";
+}
+
+.formulario-simple__formulario input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid #fdba74;
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  font: inherit;
+  background: var(--color-input);
+}
+
+.formulario-simple__formulario input[aria-invalid="true"] {
+  border-color: #dc2626;
+}
+
+.formulario-simple__formulario input:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.formulario-simple__formulario small {
+  color: var(--color-muted);
+  line-height: 1.45;
+  text-align: right;
+}
+
+.formulario-simple__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.formulario-simple__boton {
+  flex: 1;
+  min-width: 8rem;
+  margin-top: 0;
+  padding: 0.9rem 1.3rem;
+  border: 2px solid #ea580c;
+  border-radius: 0.75rem;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  background: #ea580c;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.formulario-simple__boton--secundario {
+  border-color: #c2410c;
+  color: #c2410c;
+  background: transparent;
+}
+
+.formulario-simple__boton--secundario:hover {
+  color: #ffffff;
+  background: #c2410c;
+}
+
+.formulario-simple__boton:hover {
+  transform: translateY(-2px);
+  background: #c2410c;
+}
+
+.formulario-simple__boton:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.formulario-simple__error,
+.formulario-simple__mensaje {
+  margin: 0;
+  padding: 0.8rem 1rem;
+  line-height: 1.5;
+}
+
+.formulario-simple__error {
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+  background: #fef2f2;
+}
+
+.formulario-simple__mensaje {
+  border-left: 4px solid #16a34a;
+  color: #166534;
+  font-weight: 700;
+  background: #f0fdf4;
+}
+
+.formulario-simple__bienvenida {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  width: 100%;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid #86efac;
+  border-radius: 1.25rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  box-shadow: 0 1rem 2rem rgb(22 101 52 / 12%);
+  animation: formulario-aparicion 220ms ease both;
+}
+
+.formulario-simple__bienvenida h2 {
+  margin: 0;
+}
+
+.formulario-simple__confirmacion-icono {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 900;
+  background: #16a34a;
+}
+
+.formulario-simple__saludo,
+.formulario-simple__bienvenida-texto {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.formulario-simple__saludo {
+  font-size: clamp(1.2rem, 3vw, 1.65rem);
+}
+
+.formulario-simple__bienvenida-texto {
+  color: var(--color-muted);
+}
+
+.formulario-simple__bienvenida .formulario-simple__boton {
+  width: auto;
+  margin-top: 0.5rem;
+}
+
+:root[data-theme="dark"] .formulario-simple__etiqueta {
+  color: #fed7aa;
+}
+
+:root[data-theme="dark"] .formulario-simple__puntos div {
+  border-left-color: #a5b4fc;
+  background: #1e293b;
+}
+
+:root[data-theme="dark"] .formulario-simple__puntos span {
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .formulario-simple__formulario {
+  border-color: #c2410c;
+  background: rgb(15 23 42 / 80%);
+}
+
+:root[data-theme="dark"] .formulario-simple__vista-etiqueta {
+  color: #fed7aa;
+}
+
+:root[data-theme="dark"] .formulario-simple__bienvenida {
+  border-color: #166534;
+  background: #172554;
+}
+
+:root[data-theme="dark"] .formulario-simple__boton--secundario {
+  border-color: #fdba74;
+  color: #fed7aa;
+}
+
+@keyframes formulario-aparicion {
+  from {
+    opacity: 0;
+    transform: translateY(0.35rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 760px) {
+  .formulario-simple {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .formulario-simple__formulario {
+    margin-top: 1rem;
+  }
+
+  .formulario-simple__puntos {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .formulario-simple__puntos div {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .formulario-simple__puntos p {
+    font-size: 0.8rem;
+  }
+
+  .formulario-simple__bienvenida {
+    margin-top: 1rem;
+  }
+
+  .formulario-simple__boton {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .formulario-simple__bienvenida,
+  .formulario-simple__boton {
+    animation: none;
+    transition: none;
+  }
+}

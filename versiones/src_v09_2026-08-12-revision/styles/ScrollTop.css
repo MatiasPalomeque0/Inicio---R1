@@ -1,0 +1,30 @@
+.scroll-top {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 110;
+  display: grid;
+  width: 2.9rem;
+  height: 2.9rem;
+  place-items: center;
+  border: 2px solid #818cf8;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  background: #3730a3;
+  box-shadow: 0 0.5rem 1rem rgb(15 23 42 / 18%);
+  cursor: pointer;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.scroll-top:hover {
+  transform: translateY(-2px);
+  background: #312e81;
+}
+
+.scroll-top:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 3px;
+}
+

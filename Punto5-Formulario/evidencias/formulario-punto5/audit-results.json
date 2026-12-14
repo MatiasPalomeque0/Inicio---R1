@@ -1,0 +1,710 @@
+{
+  "generatedAt": "2026-11-03T17:02:39.746Z",
+  "baseUrl": "http://127.0.0.1:5177/",
+  "viewports": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1440
+    ]
+  ],
+  "functional": {
+    "checks": [
+      {
+        "number": 1,
+        "requirement": "El formulario se muestra correctamente",
+        "evidence": "Playwright functional check #1",
+        "status": "APROBADO"
+      },
+      {
+        "number": 2,
+        "requirement": "El campo comienza vacío",
+        "evidence": "Playwright functional check #2",
+        "status": "APROBADO"
+      },
+      {
+        "number": 3,
+        "requirement": "El usuario puede escribir un nombre",
+        "evidence": "Playwright functional check #3",
+        "status": "APROBADO"
+      },
+      {
+        "number": 4,
+        "requirement": "El estado React se actualiza mientras escribe",
+        "evidence": "Playwright functional check #4",
+        "status": "APROBADO"
+      },
+      {
+        "number": 5,
+        "requirement": "Enviar un nombre válido muestra la bienvenida",
+        "evidence": "Playwright functional check #5",
+        "status": "APROBADO"
+      },
+      {
+        "number": 6,
+        "requirement": "El saludo utiliza el nombre enviado",
+        "evidence": "Playwright functional check #6",
+        "status": "APROBADO"
+      },
+      {
+        "number": 7,
+        "requirement": "Presionar Enter envía el formulario",
+        "evidence": "Playwright functional check #7",
+        "status": "APROBADO"
+      },
+      {
+        "number": 8,
+        "requirement": "El envío no recarga la página",
+        "evidence": "Playwright functional check #8",
+        "status": "APROBADO"
+      },
+      {
+        "number": 9,
+        "requirement": "Rechazar el campo vacío",
+        "evidence": "Playwright functional check #9",
+        "status": "APROBADO"
+      },
+      {
+        "number": 10,
+        "requirement": "Rechazar entradas solo con espacios",
+        "evidence": "Playwright functional check #10",
+        "status": "APROBADO"
+      },
+      {
+        "number": 11,
+        "requirement": "Eliminar espacios iniciales y finales",
+        "evidence": "Playwright functional check #11",
+        "status": "APROBADO"
+      },
+      {
+        "number": 12,
+        "requirement": "Normalizar espacios consecutivos",
+        "evidence": "Playwright functional check #12",
+        "status": "APROBADO"
+      },
+      {
+        "number": 13,
+        "requirement": "Aceptar nombres de un carácter",
+        "evidence": "Playwright functional check #13",
+        "status": "APROBADO"
+      },
+      {
+        "number": 14,
+        "requirement": "Aceptar nombres compuestos",
+        "evidence": "Playwright functional check #14",
+        "status": "APROBADO"
+      },
+      {
+        "number": 15,
+        "requirement": "Aceptar tildes y ñ",
+        "evidence": "Playwright functional check #15",
+        "status": "APROBADO"
+      },
+      {
+        "number": 16,
+        "requirement": "Aceptar apóstrofes y guiones legítimos",
+        "evidence": "Playwright functional check #16",
+        "status": "APROBADO"
+      },
+      {
+        "number": 17,
+        "requirement": "Rechazar más de 80 caracteres con mensaje claro",
+        "evidence": "Playwright functional check #17",
+        "status": "APROBADO"
+      },
+      {
+        "number": 18,
+        "requirement": "Conservar el texto después de un error",
+        "evidence": "Playwright functional check #18",
+        "status": "APROBADO"
+      },
+      {
+        "number": 19,
+        "requirement": "El mensaje no aparece antes del primer envío válido",
+        "evidence": "Playwright functional check #19",
+        "status": "APROBADO"
+      },
+      {
+        "number": 20,
+        "requirement": "Modificar el input no cambia la bienvenida anterior",
+        "evidence": "Playwright functional check #20",
+        "status": "APROBADO"
+      },
+      {
+        "number": 21,
+        "requirement": "Enviar un nuevo nombre actualiza la bienvenida",
+        "evidence": "Playwright functional check #21",
+        "status": "APROBADO"
+      },
+      {
+        "number": 22,
+        "requirement": "Un envío inválido no genera una bienvenida incorrecta",
+        "evidence": "Playwright functional check #22",
+        "status": "APROBADO"
+      },
+      {
+        "number": 23,
+        "requirement": "Dos clics rápidos no producen inconsistencias",
+        "evidence": "Playwright functional check #23",
+        "status": "APROBADO"
+      },
+      {
+        "number": 24,
+        "requirement": "El error desaparece después de corregir y enviar",
+        "evidence": "Playwright functional check #24",
+        "status": "APROBADO"
+      },
+      {
+        "number": 25,
+        "requirement": "F5 restablece el formulario",
+        "evidence": "Playwright functional check #25",
+        "status": "APROBADO"
+      },
+      {
+        "number": 26,
+        "requirement": "Funciona en 320 y 360 píxeles de ancho",
+        "evidence": "Playwright functional check #26",
+        "status": "APROBADO"
+      },
+      {
+        "number": 27,
+        "requirement": "Funciona en tablet y escritorio",
+        "evidence": "Playwright functional check #27",
+        "status": "APROBADO"
+      },
+      {
+        "number": 28,
+        "requirement": "No genera scroll horizontal",
+        "evidence": "Playwright functional check #28",
+        "status": "APROBADO"
+      },
+      {
+        "number": 29,
+        "requirement": "Los textos no se cortan",
+        "evidence": "Playwright functional check #29",
+        "status": "APROBADO"
+      },
+      {
+        "number": 30,
+        "requirement": "Los botones flotantes no tapan el formulario",
+        "evidence": "Playwright functional check #30",
+        "status": "APROBADO"
+      },
+      {
+        "number": 31,
+        "requirement": "El modo claro/oscuro funciona y conserva la preferencia",
+        "evidence": "Playwright functional check #31",
+        "status": "APROBADO"
+      },
+      {
+        "number": 32,
+        "requirement": "Se puede navegar mediante Tab",
+        "evidence": "Playwright functional check #32",
+        "status": "APROBADO"
+      },
+      {
+        "number": 33,
+        "requirement": "Se puede enviar mediante teclado",
+        "evidence": "Playwright functional check #33",
+        "status": "APROBADO"
+      },
+      {
+        "number": 34,
+        "requirement": "Los mensajes de error son accesibles",
+        "evidence": "Playwright functional check #34",
+        "status": "APROBADO"
+      },
+      {
+        "number": 35,
+        "requirement": "El saludo se anuncia mediante aria-live",
+        "evidence": "Playwright functional check #35",
+        "status": "APROBADO"
+      },
+      {
+        "number": 36,
+        "requirement": "No aparecen errores de consola",
+        "evidence": "Playwright functional check #36",
+        "status": "APROBADO"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "expectedChecks": 36
+  },
+  "robustness": [
+    {
+      "name": "Nombre de exactamente 80 caracteres",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Nombre de 81 caracteres",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Múltiples espacios",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Unicode, apóstrofes y guiones",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Nombre largo sin espacios",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Texto con etiquetas HTML seguro",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Envíos consecutivos",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Cambios rápidos en el input",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Modo oscuro",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Zoom del navegador simulado",
+      "status": "APROBADO"
+    },
+    {
+      "name": "Dispositivo táctil",
+      "status": "APROBADO"
+    }
+  ],
+  "visual": [
+    {
+      "viewport": "320x568",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\320x568-light.png"
+    },
+    {
+      "viewport": "320x568",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\320x568-dark.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\360x640-light.png"
+    },
+    {
+      "viewport": "360x640",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\360x640-dark.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\390x844-light.png"
+    },
+    {
+      "viewport": "390x844",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\390x844-dark.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\768x1024-light.png"
+    },
+    {
+      "viewport": "768x1024",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\768x1024-dark.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1024x768-light.png"
+    },
+    {
+      "viewport": "1024x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1024x768-dark.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1366x768-light.png"
+    },
+    {
+      "viewport": "1366x768",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1366x768-dark.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1920x1080-light.png"
+    },
+    {
+      "viewport": "1920x1080",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\1920x1080-dark.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "light",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 4.786391885276798
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\2560x1440-light.png"
+    },
+    {
+      "viewport": "2560x1440",
+      "theme": "dark",
+      "themeApplied": true,
+      "layout": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440
+        },
+        "documentOverflow": false,
+        "overflowingElements": [],
+        "formInside": true,
+        "inputInside": true,
+        "submitInside": true,
+        "textFits": true,
+        "themeInside": true,
+        "scrollTopHidden": true,
+        "floatersAvoidForm": true,
+        "minContrast": 5.2857821165343895
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "screenshot": "evidencias\\formulario-punto5\\2560x1440-dark.png"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+.contador {
+  width: min(100%, 34rem);
+  padding: clamp(2rem, 6vw, 4rem);
+  border: 1px solid #c4b5fd;
+  border-radius: 1.5rem;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0 1.5rem 4rem rgb(76 29 149 / 14%);
+}
+
+.contador__etiqueta {
+  margin: 0 0 0.75rem;
+  color: #6d28d9;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contador h2 {
+  margin: 0;
+  color: #2e1065;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.contador__valor {
+  margin: 1.75rem 0;
+  color: #4c1d95;
+  font-size: clamp(3.5rem, 12vw, 6rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.contador__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.contador__boton {
+  padding: 0.8rem 1rem;
+  border: 2px solid #7c3aed;
+  border-radius: 0.75rem;
+  color: #5b21b6;
+  font: inherit;
+  font-weight: 700;
+  background: #ffffff;
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.contador__boton:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+  background: #7c3aed;
+}
+
+.contador__boton:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+.contador__boton--principal {
+  color: #ffffff;
+  background: #7c3aed;
+}
+
+.contador__boton--principal:hover {
+  background: #6d28d9;
+}
+
+@media (max-width: 420px) {
+  .contador__acciones {
+    flex-direction: column;
+  }
+
+  .contador__boton {
+    width: 100%;
+  }
+}

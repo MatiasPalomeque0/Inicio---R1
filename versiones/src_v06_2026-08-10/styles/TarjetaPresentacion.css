@@ -1,0 +1,62 @@
+.tarjeta-presentacion {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) 1fr;
+  align-items: center;
+  width: min(100%, 46rem);
+  gap: clamp(1.5rem, 5vw, 3rem);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #a5b4fc;
+  border-radius: 1.5rem;
+  background: #ffffff;
+  box-shadow: 0 1.5rem 4rem rgb(49 46 129 / 14%);
+}
+
+.tarjeta-presentacion__imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e0e7ff;
+}
+
+.tarjeta-presentacion__contenido {
+  min-width: 0;
+}
+
+.tarjeta-presentacion__etiqueta {
+  margin: 0 0 0.75rem;
+  color: #4f46e5;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tarjeta-presentacion h2 {
+  margin: 0;
+  color: #1e1b4b;
+  font-size: clamp(1.8rem, 5vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta-presentacion__profesion {
+  margin: 1rem 0 0;
+  color: #475569;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .tarjeta-presentacion {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .tarjeta-presentacion__imagen {
+    width: min(12rem, 70vw);
+  }
+}

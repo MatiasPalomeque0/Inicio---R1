@@ -1,0 +1,93 @@
+.app {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.inicio,
+.seccion-hola-mundo,
+.seccion-tarjeta,
+.seccion-contador,
+.seccion-tareas,
+.seccion-formulario {
+  display: grid;
+  width: 100%;
+  min-height: calc(100vh - 4rem);
+  place-items: center;
+  padding: clamp(5rem, 10vw, 8rem) clamp(1rem, 5vw, 3rem);
+  scroll-margin-top: 5rem;
+  background: var(--color-page);
+}
+
+.inicio {
+  align-content: center;
+  justify-items: center;
+  gap: 1.5rem;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.etiqueta {
+  margin: 0;
+  color: #4f46e5;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.inicio h1 {
+  max-width: 12ch;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(3rem, 10vw, 7rem);
+  line-height: 0.98;
+  letter-spacing: -0.07em;
+}
+
+.descripcion {
+  max-width: 48rem;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.7;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 1rem 1.6rem;
+  border: 2px solid #4f46e5;
+  border-radius: 999px;
+  color: #ffffff;
+  font-weight: 800;
+  text-decoration: none;
+  background: #4f46e5;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.boton:hover {
+  transform: translateY(-2px);
+  background: #4338ca;
+  box-shadow: 0 0.75rem 1.5rem rgb(79 70 229 / 25%);
+}
+
+.boton:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 4px;
+}
+
+:root[data-theme="dark"] .etiqueta {
+  color: #a5b4fc;
+}
+
+@media (max-width: 480px) {
+  .inicio,
+  .seccion-hola-mundo,
+  .seccion-tarjeta,
+  .seccion-contador,
+  .seccion-tareas,
+  .seccion-formulario {
+    min-height: calc(100vh - 4rem);
+    padding: 4.5rem 1rem;
+  }
+}
